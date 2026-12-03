@@ -19,7 +19,7 @@ publishes the result on GitHub Pages. The audio is never committed to this repo.
 | Source | What | License check |
 |---|---|---|
 | [OpenGameArt](https://opengameart.org) (Kenney packs and other CC0 packs) | sound effects, some music | the page's License(s) field must say **CC0**; a license file in a zip that names another license drops the zip |
-| [Wikimedia Commons](https://commons.wikimedia.org) (Musopen and other recordings of classical music and ragtime) | music | recording: **CC0**, or public domain released by the performer (PD-author, PD-self, PD-Musopen, PD-release). Files that are only public domain in the US (US government, old recordings) are left out. Composition: the composer died more than 70 years ago |
+| [Wikimedia Commons](https://commons.wikimedia.org) (Musopen and other recordings of classical music and ragtime) | music | recording: **CC0**, or public domain released by the performer (PD-author, PD-self, PD-Musopen, PD-release). Files that are only public domain in the US (US government, old recordings) are left out. Composition: only pieces picked by name in `sources.json` (no arrangements or mashups), composer died more than 70 years ago |
 
 Not used: Pixabay, Sonniss, BBC, Incompetech (CC BY), Jamendo, Internet Archive 78s. FreePD went offline in 2026.
 Freesound CC0 files can be added later (their download needs an API key).

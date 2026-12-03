@@ -279,6 +279,15 @@ def from_commons(src, work, report):
         artist = re.sub(r"<[^>]+>", "", html.unescape((meta.get("Artist") or {}).get("value", ""))).strip()
         ok.append((p, info, lic, artist))
     prefer = [w.lower() for w in src.get("prefer", [])]
+    # only the pieces asked for by name: a composer's category also holds arrangements, mashups and pieces by
+    # other (living) composers, which the composer's dates don't cover
+    def asked(x):
+        t = x[0]["title"].lower()
+        return any(w in t for w in prefer) and not re.search(r"\bvs\.?\b|remix|mashup|medley", t)
+    for x in ok:
+        if not asked(x):
+            report.append(f"- SKIP {x[0]['title']}: not one of the pieces picked in sources.json")
+    ok = [x for x in ok if asked(x)]
 
     def rank(x):
         t = x[0]["title"].lower()
@@ -294,7 +303,7 @@ def from_commons(src, work, report):
         with open(path, "wb") as fh:
             fh.write(get(info["url"]))
         dur = probe(path)
-        if not dur or dur > MAX_MUSIC_SECONDS:
+        if not dur or dur > MAX_MUSIC_SECONDS or dur < 30:
             report.append(f"- SKIP {p['title']}: length {dur and round(dur)} s")
             continue
         title = clean_title(nice_title(name), src["composer"])
