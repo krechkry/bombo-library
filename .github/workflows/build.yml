@@ -1,0 +1,51 @@
+name: Build the library
+
+# Downloads every source in sources.json, keeps only CC0 / public domain files, converts them to AAC (.m4a),
+# writes manifest.json and publishes everything on GitHub Pages. Nothing is committed: the audio lives only
+# in the Pages site, so the repo stays small.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [sources.json, "tools/**", "site-extra/**", .github/workflows/build.yml]
+  schedule:
+    - cron: "17 4 1 * *"   # once a month: every license is checked again
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Build
+        run: python3 tools/build.py --out site
+      - name: Pages files
+        run: |
+          cp site-extra/* site/
+          cp README.md site/
+          echo "### Bombo Library" >> "$GITHUB_STEP_SUMMARY"
+          head -3 site/report.md | tail -1 >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

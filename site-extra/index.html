@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bombo Library</title>
+<style>
+ body { font: 16px/1.5 -apple-system, system-ui, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 16px; background: #111; color: #eee; }
+ a { color: #c6ff3d; } table { border-collapse: collapse; width: 100%; font-size: 14px; }
+ td, th { text-align: left; padding: 4px 8px; border-bottom: 1px solid #333; vertical-align: top; } .muted { color: #999; }
+</style>
+</head>
+<body>
+<h1>Bombo Library</h1>
+<p>Free music and sound effects for <a href="https://krechkry.github.io/strih/">BOMBOCUT</a>. Every file is
+<strong>CC0 or public domain</strong> (composition and recording), so it can stay in your video. The source, author and
+license of each file are listed below and in <a href="manifest.json">manifest.json</a>. Build log: <a href="report.md">report.md</a>.</p>
+<p class="muted">Famous classical pieces are public domain, but platform bots (Content ID and similar) sometimes flag them by mistake. They are marked "may get flagged".</p>
+<table id="t"><thead><tr><th>Title</th><th>Type</th><th>Category</th><th>Author</th><th>License</th><th>Source</th></tr></thead><tbody></tbody></table>
+<script>
+fetch('manifest.json').then(r => r.json()).then(m => {
+  const tb = document.querySelector('#t tbody');
+  for (const i of m.items) {
+    const tr = document.createElement('tr');
+    const cells = [i.title + (i.flagged ? ' (may get flagged)' : ''), i.kind, i.category, i.author, i.license];
+    for (const c of cells) { const td = document.createElement('td'); td.textContent = c; tr.appendChild(td); }
+    const td = document.createElement('td'); const a = document.createElement('a');
+    a.href = i.source; a.textContent = 'page'; td.appendChild(a); tr.appendChild(td);
+    tb.appendChild(tr);
+  }
+});
+</script>
+</body>
+</html>
