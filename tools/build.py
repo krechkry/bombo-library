@@ -307,6 +307,8 @@ def from_commons(src, work, report):
             report.append(f"- SKIP {p['title']}: length {dur and round(dur)} s")
             continue
         title = clean_title(nice_title(name), src["composer"])
+        if "unknown" in artist.lower():
+            artist = ""
         if artist and slug(src["composer"]).split("-")[-1] in slug(artist):
             artist = ""   # Commons often names the composer as the artist; the performer released it as PD
         items.append({
