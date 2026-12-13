@@ -351,7 +351,7 @@ def page(cats, items, report_lines, starter_ids):
            f"<p class=note>Kurátorský výběr pro střih videa ({TODAY}). {sum(1 for m in items if m['kind']=='sfx')} "
            f"efektů, {sum(1 for m in items if m['kind']=='music')} skladeb, vše CC0 nebo volné dílo. Pořadí je "
            "stejné jako v appce. Hvězdička = je v appce i bez internetu (startovní sada). Zdroj a licence je u "
-           "každého zvuku. Jen skutečné nahrávky a zvuky z volných balíků, nic vyrobeného skriptem ani AI.</p><nav>"]
+           "každého zvuku. <b>Vyrobené</b> zvuky udělal skript tools/synth.py z čisté matematiky (žádná nahrávka ani AI, CC0). Swooshe a whooshe jsou jen skutečné nahrávky.</p><nav>"]
     for kind, label in (("sfx", "Efekty"), ("music", "Hudba")):
         out.append(f"<b>{label}:</b> ")
         for c in cats:

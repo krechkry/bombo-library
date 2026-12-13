@@ -21,10 +21,12 @@ for video editing instead of hundreds of game sounds (why: `audit-2026-12.md`).
 - Sources: OpenGameArt (CC0 checked on the page), archive.org (the item's `licenseurl` must be CC0 or the public
   domain mark), Wikimedia Commons (CC0 or released into the public domain by the author), Free Music Archive
   (CC0 1.0 on the track page, not AI generated) and Sonic Pi samples (CC0). Only real recordings and sounds from
-  free packs made by people: nothing generated (Krystof, 2026-12-13). `tools/synth.py` is kept but not used.
+  free packs made by people, plus sounds made by `tools/synth.py` from plain math (CC0, author "Bombo
+  Library") outside Swooshes & whooshes, which are real recordings only (Krystof, 2026-12-13).
 - Effects are trimmed and brought to the same loudness (peak at most -1 dBFS), music and ambiences normalized to
   -16 / -20 LUFS (two passes), AAC, mono when the source is mono.
-- Manifest version 2 adds `categories` (`id`, `kind`, `name` {en, cs}, `subtypes`) and per item `subtype`, `order`,
+- Manifest version 2 adds `categories` (`id`, `kind`, `name` {en, cs}, `icon` (an SF Symbol), `subtypes` with
+  `id`, `name`, `icon`) and per item `subtype`, `order`,
   `titles` {cs} and `tags`. Licenses stay `CC0-1.0` or `Public domain`: no credits needed anywhere.
 
 The first library (below) stays at the site's root for older app builds.

@@ -8,27 +8,31 @@
     "en": "Swooshes & whooshes",
     "cs": "Swooshe a whooshe"
    },
+   "icon": "wind",
    "subtypes": [
     {
      "id": "fast",
      "name": {
       "en": "Fast",
       "cs": "Rychlé"
-     }
+     },
+     "icon": "hare.fill"
     },
     {
      "id": "slow",
      "name": {
       "en": "Slow",
       "cs": "Pomalé"
-     }
+     },
+     "icon": "wind"
     },
     {
      "id": "transition",
      "name": {
       "en": "For a transition",
       "cs": "Do přechodu"
-     }
+     },
+     "icon": "arrow.left.arrow.right"
     }
    ]
   },
@@ -39,41 +43,47 @@
     "en": "Transitions",
     "cs": "Přechody"
    },
+   "icon": "arrow.left.arrow.right",
    "subtypes": [
     {
      "id": "riser",
      "name": {
       "en": "Riser",
       "cs": "Riser"
-     }
+     },
+     "icon": "arrow.up.right"
     },
     {
      "id": "downer",
      "name": {
       "en": "Downer",
       "cs": "Downer"
-     }
+     },
+     "icon": "arrow.down.right"
     },
     {
      "id": "impact",
      "name": {
       "en": "Impact",
       "cs": "Impact"
-     }
+     },
+     "icon": "burst.fill"
     },
     {
      "id": "reverse",
      "name": {
       "en": "Reverse",
       "cs": "Reverse"
-     }
+     },
+     "icon": "backward.fill"
     },
     {
      "id": "hit",
      "name": {
       "en": "Hit",
       "cs": "Hit"
-     }
+     },
+     "icon": "bolt.fill"
     }
    ]
   },
@@ -84,41 +94,47 @@
     "en": "Clicks & UI",
     "cs": "Kliky a UI"
    },
+   "icon": "hand.tap.fill",
    "subtypes": [
     {
      "id": "click",
      "name": {
       "en": "Click",
       "cs": "Klik"
-     }
+     },
+     "icon": "cursorarrow.click"
     },
     {
      "id": "pop",
      "name": {
       "en": "Pop",
       "cs": "Pop"
-     }
+     },
+     "icon": "circle.circle"
     },
     {
      "id": "bubble",
      "name": {
       "en": "Bubble",
       "cs": "Bublina"
-     }
+     },
+     "icon": "bubbles.and.sparkles.fill"
     },
     {
      "id": "notification",
      "name": {
       "en": "Notification",
       "cs": "Notifikace"
-     }
+     },
+     "icon": "bell.fill"
     },
     {
      "id": "typing",
      "name": {
       "en": "Typing",
       "cs": "Psaní na klávesnici"
-     }
+     },
+     "icon": "keyboard.fill"
     }
    ]
   },
@@ -129,48 +145,55 @@
     "en": "Mechanical",
     "cs": "Mechanické"
    },
+   "icon": "gearshape.fill",
    "subtypes": [
     {
      "id": "shutter",
      "name": {
       "en": "Camera shutter",
       "cs": "Závěrka foťáku"
-     }
+     },
+     "icon": "camera.fill"
     },
     {
      "id": "switch",
      "name": {
       "en": "Switch",
       "cs": "Vypínač"
-     }
+     },
+     "icon": "lightswitch.on.fill"
     },
     {
      "id": "motor",
      "name": {
       "en": "Motor",
       "cs": "Motor"
-     }
+     },
+     "icon": "car.fill"
     },
     {
      "id": "door",
      "name": {
       "en": "Door",
       "cs": "Dveře"
-     }
+     },
+     "icon": "door.left.hand.open"
     },
     {
      "id": "zip",
      "name": {
       "en": "Zip",
       "cs": "Zip"
-     }
+     },
+     "icon": "zipper.page"
     },
     {
      "id": "clock",
      "name": {
-      "en": "Clock",
-      "cs": "Hodiny"
-     }
+      "en": "Clocks & ticking",
+      "cs": "Hodiny a tikání"
+     },
+     "icon": "clock.fill"
     }
    ]
   },
@@ -181,41 +204,39 @@
     "en": "Cinematic",
     "cs": "Filmové"
    },
+   "icon": "film.fill",
    "subtypes": [
     {
      "id": "braam",
      "name": {
       "en": "Braam",
       "cs": "Braam"
-     }
+     },
+     "icon": "speaker.wave.3.fill"
     },
     {
      "id": "drone",
      "name": {
       "en": "Drone",
       "cs": "Dron"
-     }
+     },
+     "icon": "waveform"
     },
     {
      "id": "tension",
      "name": {
       "en": "Tension",
       "cs": "Napětí"
-     }
+     },
+     "icon": "exclamationmark.triangle.fill"
     },
     {
      "id": "explosion",
      "name": {
       "en": "Explosion",
       "cs": "Výbuch"
-     }
-    },
-    {
-     "id": "ticking",
-     "name": {
-      "en": "Ticking",
-      "cs": "Tikání"
-     }
+     },
+     "icon": "flame.fill"
     }
    ]
   },
@@ -226,41 +247,47 @@
     "en": "Comic & meme",
     "cs": "Komické a meme"
    },
+   "icon": "theatermasks.fill",
    "subtypes": [
     {
      "id": "boing",
      "name": {
       "en": "Boing",
       "cs": "Boing"
-     }
+     },
+     "icon": "arrow.up.and.down"
     },
     {
      "id": "cartoon",
      "name": {
       "en": "Cartoon",
       "cs": "Cartoon"
-     }
+     },
+     "icon": "sparkles"
     },
     {
      "id": "fail",
      "name": {
       "en": "Fail",
       "cs": "Fail"
-     }
+     },
+     "icon": "hand.thumbsdown.fill"
     },
     {
      "id": "scratch",
      "name": {
       "en": "Vinyl scratch",
       "cs": "Vinyl scratch"
-     }
+     },
+     "icon": "opticaldisc.fill"
     },
     {
      "id": "rimshot",
      "name": {
       "en": "Rimshot",
       "cs": "Rimshot"
-     }
+     },
+     "icon": "music.quarternote.3"
     }
    ]
   },
@@ -271,34 +298,39 @@
     "en": "Glitch & digital",
     "cs": "Glitch a digitální"
    },
+   "icon": "waveform.path.ecg",
    "subtypes": [
     {
      "id": "glitch",
      "name": {
       "en": "Glitch",
       "cs": "Glitch"
-     }
+     },
+     "icon": "bolt.horizontal.fill"
     },
     {
      "id": "noise",
      "name": {
       "en": "Noise",
       "cs": "Šum"
-     }
+     },
+     "icon": "tv"
     },
     {
      "id": "vhs",
      "name": {
       "en": "VHS & tape",
       "cs": "VHS a páska"
-     }
+     },
+     "icon": "recordingtape"
     },
     {
      "id": "8bit",
      "name": {
       "en": "8-bit",
       "cs": "8-bit"
-     }
+     },
+     "icon": "gamecontroller.fill"
     }
    ]
   },
@@ -309,34 +341,39 @@
     "en": "People",
     "cs": "Lidé"
    },
+   "icon": "person.2.fill",
    "subtypes": [
     {
      "id": "laugh",
      "name": {
       "en": "Laughter",
       "cs": "Smích"
-     }
+     },
+     "icon": "face.smiling"
     },
     {
      "id": "applause",
      "name": {
       "en": "Applause",
       "cs": "Potlesk"
-     }
+     },
+     "icon": "hands.clap.fill"
     },
     {
      "id": "wow",
      "name": {
       "en": "Wow & cheer",
       "cs": "Wow a jásot"
-     }
+     },
+     "icon": "star.bubble.fill"
     },
     {
      "id": "breath",
      "name": {
       "en": "Breath",
       "cs": "Nádech"
-     }
+     },
+     "icon": "lungs.fill"
     }
    ]
   },
@@ -347,41 +384,47 @@
     "en": "Ambiences",
     "cs": "Atmosféry"
    },
+   "icon": "leaf.fill",
    "subtypes": [
     {
      "id": "city",
      "name": {
       "en": "City",
       "cs": "Město"
-     }
+     },
+     "icon": "building.2.fill"
     },
     {
      "id": "nature",
      "name": {
       "en": "Nature",
       "cs": "Příroda"
-     }
+     },
+     "icon": "tree.fill"
     },
     {
      "id": "rain",
      "name": {
       "en": "Rain",
       "cs": "Déšť"
-     }
+     },
+     "icon": "cloud.rain.fill"
     },
     {
      "id": "crowd",
      "name": {
       "en": "Crowd",
       "cs": "Dav"
-     }
+     },
+     "icon": "person.3.fill"
     },
     {
      "id": "office",
      "name": {
       "en": "Office",
       "cs": "Kancelář"
-     }
+     },
+     "icon": "desktopcomputer"
     }
    ]
   },
@@ -391,7 +434,8 @@
    "name": {
     "en": "Corporate",
     "cs": "Korporát"
-   }
+   },
+   "icon": "briefcase.fill"
   },
   {
    "id": "pop",
@@ -399,7 +443,8 @@
    "name": {
     "en": "Pop",
     "cs": "Pop"
-   }
+   },
+   "icon": "star.fill"
   },
   {
    "id": "hiphop",
@@ -407,7 +452,8 @@
    "name": {
     "en": "Hip-hop beat",
     "cs": "Hip-hop beat"
-   }
+   },
+   "icon": "headphones"
   },
   {
    "id": "trap",
@@ -415,7 +461,8 @@
    "name": {
     "en": "Trap beat",
     "cs": "Trap beat"
-   }
+   },
+   "icon": "hifispeaker.fill"
   },
   {
    "id": "lofi",
@@ -423,7 +470,8 @@
    "name": {
     "en": "Lo-fi",
     "cs": "Lo-fi"
-   }
+   },
+   "icon": "cup.and.saucer.fill"
   },
   {
    "id": "dnb",
@@ -431,7 +479,8 @@
    "name": {
     "en": "Drum and bass",
     "cs": "Drum and bass"
-   }
+   },
+   "icon": "bolt.fill"
   },
   {
    "id": "electronic",
@@ -439,7 +488,8 @@
    "name": {
     "en": "Electronic",
     "cs": "Elektronická"
-   }
+   },
+   "icon": "waveform.path"
   },
   {
    "id": "rock",
@@ -447,7 +497,8 @@
    "name": {
     "en": "Rock",
     "cs": "Rock"
-   }
+   },
+   "icon": "guitars.fill"
   },
   {
    "id": "punk",
@@ -455,7 +506,8 @@
    "name": {
     "en": "Punk",
     "cs": "Punk"
-   }
+   },
+   "icon": "flame.fill"
   },
   {
    "id": "metal",
@@ -463,7 +515,8 @@
    "name": {
     "en": "Metal",
     "cs": "Metal"
-   }
+   },
+   "icon": "hammer.fill"
   },
   {
    "id": "jazz",
@@ -471,7 +524,8 @@
    "name": {
     "en": "Jazz",
     "cs": "Jazz"
-   }
+   },
+   "icon": "music.mic"
   },
   {
    "id": "swing",
@@ -479,7 +533,8 @@
    "name": {
     "en": "Swing",
     "cs": "Swing"
-   }
+   },
+   "icon": "figure.dance"
   },
   {
    "id": "acoustic",
@@ -487,7 +542,8 @@
    "name": {
     "en": "Acoustic",
     "cs": "Akustická"
-   }
+   },
+   "icon": "music.note"
   },
   {
    "id": "cinematic",
@@ -495,7 +551,8 @@
    "name": {
     "en": "Cinematic",
     "cs": "Cinematic"
-   }
+   },
+   "icon": "film.fill"
   },
   {
    "id": "ambient",
@@ -503,7 +560,8 @@
    "name": {
     "en": "Ambient",
     "cs": "Ambient"
-   }
+   },
+   "icon": "moon.stars.fill"
   }
  ],
  "items": [
@@ -571,32 +629,6 @@
    }
   },
   {
-   "id": "ext-whoosh-bamboo",
-   "category": "whoosh",
-   "subtype": "fast",
-   "title": "Stick swoosh",
-   "title_cs": "Švih holí",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
-    "file": "https://opengameart.org/sites/default/files/swoshes.7z",
-    "entry": "swosh-05.flac"
-   }
-  },
-  {
-   "id": "oga-air-whoosh-whoosh2-0",
-   "category": "whoosh",
-   "subtype": "slow",
-   "title": "Air whoosh",
-   "title_cs": "Vzduch, whoosh",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/air-whoosh",
-    "file": "https://opengameart.org/sites/default/files/whoosh2_0.wav"
-   },
-   "starter": true
-  },
-  {
    "id": "ext-whoosh-ambi",
    "category": "whoosh",
    "subtype": "slow",
@@ -605,7 +637,8 @@
    "from": {
     "type": "sonicpi",
     "name": "ambi_swoosh"
-   }
+   },
+   "starter": true
   },
   {
    "id": "ext-whoosh-dark",
@@ -683,6 +716,18 @@
    }
   },
   {
+   "id": "bl-riser-1",
+   "category": "transition",
+   "subtype": "riser",
+   "title": "Riser 2 s",
+   "title_cs": "Riser 2 s",
+   "from": {
+    "type": "synth",
+    "name": "riser-1"
+   },
+   "starter": true
+  },
+  {
    "id": "ext-riser-phonk",
    "category": "transition",
    "subtype": "riser",
@@ -691,8 +736,18 @@
    "from": {
     "type": "commons",
     "title": "File:Phonk Riser (1) Sample.wav"
-   },
-   "starter": true
+   }
+  },
+  {
+   "id": "bl-riser-2",
+   "category": "transition",
+   "subtype": "riser",
+   "title": "Riser 4 s",
+   "title_cs": "Riser 4 s",
+   "from": {
+    "type": "synth",
+    "name": "riser-2"
+   }
   },
   {
    "id": "ext-riser-finale",
@@ -706,30 +761,16 @@
    }
   },
   {
-   "id": "ext-riser-retro-1",
+   "id": "bl-downer-1",
    "category": "transition",
-   "subtype": "riser",
-   "title": "Retro rise",
-   "title_cs": "Retro stoupání",
+   "subtype": "downer",
+   "title": "Downlifter, short",
+   "title_cs": "Downer, krátký",
    "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/15-strange-retro-sfx",
-    "file": "https://opengameart.org/sites/default/files/strange_retrosfx_wav_0.zip",
-    "entry": "strange_retrosfx01_rise1.wav"
-   }
-  },
-  {
-   "id": "ext-riser-retro-2",
-   "category": "transition",
-   "subtype": "riser",
-   "title": "Retro rise 2",
-   "title_cs": "Retro stoupání 2",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/15-strange-retro-sfx",
-    "file": "https://opengameart.org/sites/default/files/strange_retrosfx_wav_0.zip",
-    "entry": "strange_retrosfx02_rise2.wav"
-   }
+    "type": "synth",
+    "name": "downer-1"
+   },
+   "starter": true
   },
   {
    "id": "ext-downer-bass-drop",
@@ -740,8 +781,18 @@
    "from": {
     "type": "sonicpi",
     "name": "bass_drop_c"
-   },
-   "starter": true
+   }
+  },
+  {
+   "id": "bl-downer-2",
+   "category": "transition",
+   "subtype": "downer",
+   "title": "Downlifter, long",
+   "title_cs": "Downer, dlouhý",
+   "from": {
+    "type": "synth",
+    "name": "downer-2"
+   }
   },
   {
    "id": "ext-downer-piano",
@@ -755,30 +806,16 @@
    }
   },
   {
-   "id": "ext-downer-retro-1",
+   "id": "bl-impact-1",
    "category": "transition",
-   "subtype": "downer",
-   "title": "Retro fall",
-   "title_cs": "Retro pád",
+   "subtype": "impact",
+   "title": "Boom",
+   "title_cs": "Boom",
    "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/15-strange-retro-sfx",
-    "file": "https://opengameart.org/sites/default/files/strange_retrosfx_wav_0.zip",
-    "entry": "strange_retrosfx04_fall1.wav"
-   }
-  },
-  {
-   "id": "ext-downer-retro-2",
-   "category": "transition",
-   "subtype": "downer",
-   "title": "Retro fall 2",
-   "title_cs": "Retro pád 2",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/15-strange-retro-sfx",
-    "file": "https://opengameart.org/sites/default/files/strange_retrosfx_wav_0.zip",
-    "entry": "strange_retrosfx05_fall2.wav"
-   }
+    "type": "synth",
+    "name": "impact-1"
+   },
+   "starter": true
   },
   {
    "id": "oga-kenney-sci-fi-sounds-audio-lowfrequency-explosion-001",
@@ -792,8 +829,18 @@
     "file": "https://opengameart.org/sites/default/files/sci-fi_sounds.zip",
     "entry": "Audio/lowFrequency_explosion_001.ogg"
    },
-   "starter": true,
    "pack": "Kenney Sci-fi Sounds"
+  },
+  {
+   "id": "bl-impact-2",
+   "category": "transition",
+   "subtype": "impact",
+   "title": "Deep boom",
+   "title_cs": "Hluboký boom",
+   "from": {
+    "type": "synth",
+    "name": "impact-2"
+   }
   },
   {
    "id": "ext-impact-boom",
@@ -807,29 +854,16 @@
    }
   },
   {
-   "id": "ext-impact-cannon",
+   "id": "bl-reverse-1",
    "category": "transition",
-   "subtype": "impact",
-   "title": "Cannon",
-   "title_cs": "Dělo",
+   "subtype": "reverse",
+   "title": "Reverse cymbal, short",
+   "title_cs": "Reverse činel, krátký",
    "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
-    "file": "https://opengameart.org/sites/default/files/25-CC0-bang-sfx.zip",
-    "entry": "cannon_01.ogg"
-   }
-  },
-  {
-   "id": "ext-impact-distant",
-   "category": "transition",
-   "subtype": "impact",
-   "title": "Distant boom",
-   "title_cs": "Vzdálený boom",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/muffled-distant-explosion",
-    "file": "https://opengameart.org/sites/default/files/NenadSimic%20-%20Muffled%20Distant%20Explosion.wav"
-   }
+    "type": "synth",
+    "name": "reverse-1"
+   },
+   "starter": true
   },
   {
    "id": "ext-reverse-cymbal",
@@ -841,8 +875,18 @@
     "type": "sonicpi",
     "name": "drum_cymbal_open"
    },
-   "starter": true,
    "reverse": true
+  },
+  {
+   "id": "bl-reverse-2",
+   "category": "transition",
+   "subtype": "reverse",
+   "title": "Reverse cymbal, long",
+   "title_cs": "Reverse činel, dlouhý",
+   "from": {
+    "type": "synth",
+    "name": "reverse-2"
+   }
   },
   {
    "id": "ext-reverse-splash",
@@ -857,17 +901,16 @@
    "reverse": true
   },
   {
-   "id": "ext-reverse-time",
+   "id": "bl-hit-1",
    "category": "transition",
-   "subtype": "reverse",
-   "title": "Time reverse",
-   "title_cs": "Obrácený čas",
+   "subtype": "hit",
+   "title": "Cinematic hit",
+   "title_cs": "Filmový hit",
    "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/reversing-time-stuck-in-time",
-    "file": "https://opengameart.org/sites/default/files/Reverse-Time-Loop-isaiah658.wav"
+    "type": "synth",
+    "name": "hit-1"
    },
-   "length": 4
+   "starter": true
   },
   {
    "id": "oga-100-cc0-sfx-gong-01",
@@ -881,8 +924,18 @@
     "file": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
     "entry": "gong_01.ogg"
    },
-   "starter": true,
    "pack": "100 CC0 SFX"
+  },
+  {
+   "id": "bl-hit-2",
+   "category": "transition",
+   "subtype": "hit",
+   "title": "Metal hit",
+   "title_cs": "Kovový hit",
+   "from": {
+    "type": "synth",
+    "name": "hit-2"
+   }
   },
   {
    "id": "ext-hit-impact-1",
@@ -893,43 +946,6 @@
    "from": {
     "type": "sonicpi",
     "name": "perc_impact1"
-   }
-  },
-  {
-   "id": "ext-hit-impact-2",
-   "category": "transition",
-   "subtype": "hit",
-   "title": "Impact hit 2",
-   "title_cs": "Úder 2",
-   "from": {
-    "type": "sonicpi",
-    "name": "perc_impact2"
-   }
-  },
-  {
-   "id": "ext-hit-metal",
-   "category": "transition",
-   "subtype": "hit",
-   "title": "Metal impact",
-   "title_cs": "Kovový úder",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/impact",
-    "file": "https://opengameart.org/sites/default/files/qubodupImpact.7z",
-    "entry": "qubodupImpact/qubodupImpactMetal.flac"
-   }
-  },
-  {
-   "id": "ext-hit-stone",
-   "category": "transition",
-   "subtype": "hit",
-   "title": "Stone impact",
-   "title_cs": "Kamenný úder",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/impact",
-    "file": "https://opengameart.org/sites/default/files/qubodupImpact.7z",
-    "entry": "qubodupImpact/qubodupImpactStone.flac"
    }
   },
   {
@@ -989,6 +1005,17 @@
    "starter": true
   },
   {
+   "id": "bl-pop-1",
+   "category": "ui",
+   "subtype": "pop",
+   "title": "Pop",
+   "title_cs": "Pop",
+   "from": {
+    "type": "synth",
+    "name": "pop-1"
+   }
+  },
+  {
    "id": "ext-pop-1",
    "category": "ui",
    "subtype": "pop",
@@ -1001,28 +1028,14 @@
    }
   },
   {
-   "id": "ext-pop-2",
+   "id": "bl-pop-2",
    "category": "ui",
    "subtype": "pop",
-   "title": "Pop 2",
-   "title_cs": "Pop 2",
+   "title": "Pop, low",
+   "title_cs": "Pop, hluboký",
    "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/3-pop-sounds",
-    "file": "https://opengameart.org/sites/default/files/3pops.zip",
-    "entry": "3pops/pop1.ogg"
-   }
-  },
-  {
-   "id": "ext-pop-3",
-   "category": "ui",
-   "subtype": "pop",
-   "title": "Pop, soft",
-   "title_cs": "Pop, jemný",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/pop",
-    "file": "https://opengameart.org/sites/default/files/pop_.wav"
+    "type": "synth",
+    "name": "pop-2"
    }
   },
   {
@@ -1039,6 +1052,17 @@
    "starter": true
   },
   {
+   "id": "bl-bubble-1",
+   "category": "ui",
+   "subtype": "bubble",
+   "title": "Bubbles",
+   "title_cs": "Bublinky",
+   "from": {
+    "type": "synth",
+    "name": "bubble-1"
+   }
+  },
+  {
    "id": "ext-bubble-2",
    "category": "ui",
    "subtype": "bubble",
@@ -1051,29 +1075,15 @@
    }
   },
   {
-   "id": "ext-bubble-pop",
+   "id": "bl-bubble-2",
    "category": "ui",
    "subtype": "bubble",
-   "title": "Bubbles pop",
-   "title_cs": "Praskání bublin",
+   "title": "Bubble",
+   "title_cs": "Bublina",
    "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/bubbles-pop",
-    "file": "https://opengameart.org/sites/default/files/pop.ogg"
+    "type": "synth",
+    "name": "bubble-2"
    }
-  },
-  {
-   "id": "ext-bubble-water",
-   "category": "ui",
-   "subtype": "bubble",
-   "title": "Water bubbles",
-   "title_cs": "Bublání vody",
-   "from": {
-    "type": "commons",
-    "title": "File:Water bubbles chortling.ogg"
-   },
-   "start": 2,
-   "length": 3
   },
   {
    "id": "oga-kenney-interface-sounds-audio-confirmation-002",
@@ -1091,6 +1101,17 @@
    "pack": "Kenney Interface Sounds"
   },
   {
+   "id": "bl-ding-1",
+   "category": "ui",
+   "subtype": "notification",
+   "title": "Notification",
+   "title_cs": "Notifikace",
+   "from": {
+    "type": "synth",
+    "name": "ding-1"
+   }
+  },
+  {
    "id": "ext-ding-bell",
    "category": "ui",
    "subtype": "notification",
@@ -1103,6 +1124,17 @@
    }
   },
   {
+   "id": "bl-ding-2",
+   "category": "ui",
+   "subtype": "notification",
+   "title": "Ding",
+   "title_cs": "Cink",
+   "from": {
+    "type": "synth",
+    "name": "ding-2"
+   }
+  },
+  {
    "id": "ext-ding-pleasing",
    "category": "ui",
    "subtype": "notification",
@@ -1112,29 +1144,6 @@
     "type": "oga",
     "page": "https://opengameart.org/content/pleasing-bell-sound-effect",
     "file": "https://opengameart.org/sites/default/files/pleasing-bell.wav"
-   }
-  },
-  {
-   "id": "ext-ding-elevator",
-   "category": "ui",
-   "subtype": "notification",
-   "title": "Elevator ding",
-   "title_cs": "Výtah",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/elevator-ding",
-    "file": "https://opengameart.org/sites/default/files/elevatording_0.ogg"
-   }
-  },
-  {
-   "id": "ext-ding-typewriter",
-   "category": "ui",
-   "subtype": "notification",
-   "title": "Typewriter bell",
-   "title_cs": "Zvonek psacího stroje",
-   "from": {
-    "type": "commons",
-    "title": "File:406243 stubb typewriter-ding-near-mono.wav"
    }
   },
   {
@@ -1204,6 +1213,17 @@
    "starter": true
   },
   {
+   "id": "bl-shutter-1",
+   "category": "mechanical",
+   "subtype": "shutter",
+   "title": "Camera shutter",
+   "title_cs": "Závěrka foťáku",
+   "from": {
+    "type": "synth",
+    "name": "shutter-1"
+   }
+  },
+  {
    "id": "ext-shutter-camera-2",
    "category": "mechanical",
    "subtype": "shutter",
@@ -1217,15 +1237,14 @@
    }
   },
   {
-   "id": "ext-shutter-facade",
+   "id": "bl-shutter-2",
    "category": "mechanical",
    "subtype": "shutter",
-   "title": "Camera click",
-   "title_cs": "Cvaknutí foťáku",
+   "title": "Shutter and film wind",
+   "title_cs": "Závěrka a natažení filmu",
    "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/camerashudder",
-    "file": "https://opengameart.org/sites/default/files/camera_0.ogg"
+    "type": "synth",
+    "name": "shutter-2"
    }
   },
   {
@@ -1258,19 +1277,6 @@
    "pack": "100 CC0 SFX"
   },
   {
-   "id": "ext-motor-car-start",
-   "category": "mechanical",
-   "subtype": "motor",
-   "title": "Car engine start",
-   "title_cs": "Nastartování auta",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/car-engine-start-01",
-    "file": "https://opengameart.org/sites/default/files/generic_car_startengine.wav"
-   },
-   "starter": true
-  },
-  {
    "id": "ext-motor-moped",
    "category": "mechanical",
    "subtype": "motor",
@@ -1280,6 +1286,7 @@
     "type": "commons",
     "title": "File:Moped driving by.ogg"
    },
+   "starter": true,
    "length": 10
   },
   {
@@ -1292,20 +1299,6 @@
     "type": "commons",
     "title": "File:Motorbike 1.ogg"
    }
-  },
-  {
-   "id": "oga-100-cc0-sfx-machine-01",
-   "category": "mechanical",
-   "subtype": "motor",
-   "title": "Machine",
-   "title_cs": "Stroj",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/100-cc0-sfx",
-    "file": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
-    "entry": "machine_01.ogg"
-   },
-   "pack": "100 CC0 SFX"
   },
   {
    "id": "oga-100-cc0-sfx-door-01",
@@ -1377,6 +1370,17 @@
    "length": 8
   },
   {
+   "id": "bl-clock-1",
+   "category": "mechanical",
+   "subtype": "clock",
+   "title": "Clock ticking",
+   "title_cs": "Tikání hodin",
+   "from": {
+    "type": "synth",
+    "name": "clock-1"
+   }
+  },
+  {
    "id": "ext-clock-alarm",
    "category": "mechanical",
    "subtype": "clock",
@@ -1387,6 +1391,17 @@
     "title": "File:Alarm clock ticking.ogg"
    },
    "length": 8
+  },
+  {
+   "id": "bl-clock-2",
+   "category": "mechanical",
+   "subtype": "clock",
+   "title": "Fast ticking",
+   "title_cs": "Rychlé tikání",
+   "from": {
+    "type": "synth",
+    "name": "clock-2"
+   }
   },
   {
    "id": "ext-clock-loop",
@@ -1401,6 +1416,29 @@
    }
   },
   {
+   "id": "bl-countdown-1",
+   "category": "mechanical",
+   "subtype": "clock",
+   "title": "Countdown beeps",
+   "title_cs": "Odpočet, pípání",
+   "from": {
+    "type": "synth",
+    "name": "countdown-1"
+   }
+  },
+  {
+   "id": "bl-braam-1",
+   "category": "film",
+   "subtype": "braam",
+   "title": "Braam",
+   "title_cs": "Braam",
+   "from": {
+    "type": "synth",
+    "name": "braam-1"
+   },
+   "starter": true
+  },
+  {
    "id": "ext-braam-unfa",
    "category": "film",
    "subtype": "braam",
@@ -1409,8 +1447,18 @@
    "from": {
     "type": "commons",
     "title": "File:647712 unfa braam.flac"
-   },
-   "starter": true
+   }
+  },
+  {
+   "id": "bl-braam-2",
+   "category": "film",
+   "subtype": "braam",
+   "title": "Braam, deep",
+   "title_cs": "Braam, hluboký",
+   "from": {
+    "type": "synth",
+    "name": "braam-2"
+   }
   },
   {
    "id": "ext-braam-danger",
@@ -1426,6 +1474,30 @@
    "length": 8
   },
   {
+   "id": "bl-braam-3",
+   "category": "film",
+   "subtype": "braam",
+   "title": "Braam, short",
+   "title_cs": "Braam, krátký",
+   "from": {
+    "type": "synth",
+    "name": "braam-3"
+   }
+  },
+  {
+   "id": "bl-drone-1",
+   "category": "film",
+   "subtype": "drone",
+   "title": "Dark drone",
+   "title_cs": "Temný dron",
+   "from": {
+    "type": "synth",
+    "name": "drone-1"
+   },
+   "starter": true,
+   "ambience": true
+  },
+  {
    "id": "ext-drone-1",
    "category": "film",
    "subtype": "drone",
@@ -1436,9 +1508,20 @@
     "page": "https://opengameart.org/content/droning-sound-effects",
     "file": "https://opengameart.org/sites/default/files/drone53.wav"
    },
-   "starter": true,
    "ambience": true,
    "length": 15
+  },
+  {
+   "id": "bl-drone-2",
+   "category": "film",
+   "subtype": "drone",
+   "title": "Calm drone",
+   "title_cs": "Klidný dron",
+   "from": {
+    "type": "synth",
+    "name": "drone-2"
+   },
+   "ambience": true
   },
   {
    "id": "ext-drone-ambi",
@@ -1465,18 +1548,16 @@
    "ambience": true
   },
   {
-   "id": "ext-drone-rumble",
+   "id": "bl-tension-1",
    "category": "film",
-   "subtype": "drone",
-   "title": "Deep rumble",
-   "title_cs": "Hluboké dunění",
+   "subtype": "tension",
+   "title": "Tension strings",
+   "title_cs": "Napětí, smyčce",
    "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/underwater-or-space-engine-rumble",
-    "file": "https://opengameart.org/sites/default/files/deep_rumble.ogg"
+    "type": "synth",
+    "name": "tension-1"
    },
-   "ambience": true,
-   "length": 15
+   "starter": true
   },
   {
    "id": "ext-tension-dark-1",
@@ -1490,9 +1571,19 @@
     "file": "https://opengameart.org/sites/default/files/dark_ambiences.zip",
     "entry": "dark_ambiences/ambience-1.wav"
    },
-   "starter": true,
    "ambience": true,
    "length": 15
+  },
+  {
+   "id": "bl-tension-2",
+   "category": "film",
+   "subtype": "tension",
+   "title": "Heartbeat",
+   "title_cs": "Tlukot srdce",
+   "from": {
+    "type": "synth",
+    "name": "tension-2"
+   }
   },
   {
    "id": "ext-tension-dark-3",
@@ -1522,18 +1613,6 @@
    },
    "ambience": true,
    "length": 15
-  },
-  {
-   "id": "ext-tension-sting",
-   "category": "film",
-   "subtype": "tension",
-   "title": "Sci-fi sting",
-   "title_cs": "Sci-fi napětí",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/long-sci-fi-sting",
-    "file": "https://opengameart.org/sites/default/files/longscifisting_0.wav"
-   }
   },
   {
    "id": "oga-kenney-sci-fi-sounds-audio-explosioncrunch-002",
@@ -1604,32 +1683,6 @@
    }
   },
   {
-   "id": "ext-countdown-beeps",
-   "category": "film",
-   "subtype": "ticking",
-   "title": "Race countdown",
-   "title_cs": "Odpočet startu",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/race-start-countdown",
-    "file": "https://opengameart.org/sites/default/files/countdown.ogg"
-   },
-   "starter": true
-  },
-  {
-   "id": "ext-countdown-voice",
-   "category": "film",
-   "subtype": "ticking",
-   "title": "Countdown 5 4 3 2 1 go",
-   "title_cs": "Odpočet 5 4 3 2 1 go",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/countdown-voiceover-robotic",
-    "file": "https://opengameart.org/sites/default/files/54321GO_TurtleForGaming.zip",
-    "entry": "54321GO.wav"
-   }
-  },
-  {
    "id": "oga-100-cc0-sfx-spring-01",
    "category": "comic",
    "subtype": "boing",
@@ -1645,6 +1698,17 @@
    "pack": "100 CC0 SFX"
   },
   {
+   "id": "bl-boing-1",
+   "category": "comic",
+   "subtype": "boing",
+   "title": "Boing",
+   "title_cs": "Boing",
+   "from": {
+    "type": "synth",
+    "name": "boing-1"
+   }
+  },
+  {
    "id": "oga-boings-bung-01",
    "category": "comic",
    "subtype": "boing",
@@ -1657,6 +1721,17 @@
    }
   },
   {
+   "id": "bl-boing-2",
+   "category": "comic",
+   "subtype": "boing",
+   "title": "Boing, big",
+   "title_cs": "Boing, velký",
+   "from": {
+    "type": "synth",
+    "name": "boing-2"
+   }
+  },
+  {
    "id": "ext-boing-aeva",
    "category": "comic",
    "subtype": "boing",
@@ -1666,30 +1741,6 @@
     "type": "oga",
     "page": "https://opengameart.org/content/boing",
     "file": "https://opengameart.org/sites/default/files/boing.flac"
-   }
-  },
-  {
-   "id": "ext-boing-game",
-   "category": "comic",
-   "subtype": "boing",
-   "title": "Boing 2",
-   "title_cs": "Boing 2",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/18-random-video-game-sound-effects",
-    "file": "https://opengameart.org/sites/default/files/sound_effects.zip",
-    "entry": "sound_effects/boing.wav"
-   }
-  },
-  {
-   "id": "ext-boing-magic",
-   "category": "comic",
-   "subtype": "boing",
-   "title": "Comic spring",
-   "title_cs": "Komická pružina",
-   "from": {
-    "type": "commons",
-    "title": "File:Comic spring up or magic trick.ogg"
    }
   },
   {
@@ -1706,6 +1757,17 @@
    "starter": true
   },
   {
+   "id": "bl-cartoon-1",
+   "category": "comic",
+   "subtype": "cartoon",
+   "title": "Slide whistle up",
+   "title_cs": "Píšťalka nahoru",
+   "from": {
+    "type": "synth",
+    "name": "cartoon-1"
+   }
+  },
+  {
    "id": "ext-cartoon-horn",
    "category": "comic",
    "subtype": "cartoon",
@@ -1715,6 +1777,17 @@
     "type": "oga",
     "page": "https://opengameart.org/content/bicycle-horn",
     "file": "https://opengameart.org/sites/default/files/bicycle-horn-1.wav"
+   }
+  },
+  {
+   "id": "bl-cartoon-2",
+   "category": "comic",
+   "subtype": "cartoon",
+   "title": "Slide whistle down",
+   "title_cs": "Píšťalka dolů",
+   "from": {
+    "type": "synth",
+    "name": "cartoon-2"
    }
   },
   {
@@ -1731,28 +1804,6 @@
    }
   },
   {
-   "id": "ext-cartoon-bonk",
-   "category": "comic",
-   "subtype": "cartoon",
-   "title": "Bonk",
-   "title_cs": "Bonk",
-   "from": {
-    "type": "commons",
-    "title": "File:Echo Bong.wav"
-   }
-  },
-  {
-   "id": "ext-cartoon-vanish",
-   "category": "comic",
-   "subtype": "cartoon",
-   "title": "Magic vanish",
-   "title_cs": "Kouzelné zmizení",
-   "from": {
-    "type": "commons",
-    "title": "File:Comic vanishing magic trick.ogg"
-   }
-  },
-  {
    "id": "oga-kenney-digital-audio-zapthreetonedown",
    "category": "comic",
    "subtype": "fail",
@@ -1766,6 +1817,17 @@
    },
    "starter": true,
    "pack": "Kenney Digital Audio"
+  },
+  {
+   "id": "bl-fail-1",
+   "category": "comic",
+   "subtype": "fail",
+   "title": "Sad trombone",
+   "title_cs": "Smutný trombon",
+   "from": {
+    "type": "synth",
+    "name": "fail-1"
+   }
   },
   {
    "id": "ext-fail-trumpet",
@@ -1826,17 +1888,6 @@
    }
   },
   {
-   "id": "ext-scratch-it",
-   "category": "comic",
-   "subtype": "scratch",
-   "title": "Scratch",
-   "title_cs": "Scratch",
-   "from": {
-    "type": "commons",
-    "title": "File:Bauchamp - 101 scratch it.ogg"
-   }
-  },
-  {
    "id": "ext-rimshot-sting",
    "category": "comic",
    "subtype": "rimshot",
@@ -1850,6 +1901,18 @@
    "length": 3.5
   },
   {
+   "id": "bl-glitch-1",
+   "category": "glitch",
+   "subtype": "glitch",
+   "title": "Glitch",
+   "title_cs": "Glitch",
+   "from": {
+    "type": "synth",
+    "name": "glitch-1"
+   },
+   "starter": true
+  },
+  {
    "id": "ext-glitch-perc-1",
    "category": "glitch",
    "subtype": "glitch",
@@ -1858,8 +1921,18 @@
    "from": {
     "type": "sonicpi",
     "name": "glitch_perc1"
-   },
-   "starter": true
+   }
+  },
+  {
+   "id": "bl-glitch-2",
+   "category": "glitch",
+   "subtype": "glitch",
+   "title": "Glitch, short",
+   "title_cs": "Glitch, krátký",
+   "from": {
+    "type": "synth",
+    "name": "glitch-2"
+   }
   },
   {
    "id": "ext-glitch-perc-3",
@@ -1873,39 +1946,27 @@
    }
   },
   {
-   "id": "ext-glitch-robot",
+   "id": "bl-glitch-3",
    "category": "glitch",
    "subtype": "glitch",
-   "title": "Robot glitch",
-   "title_cs": "Robot glitch",
+   "title": "Glitch, long",
+   "title_cs": "Glitch, dlouhý",
    "from": {
-    "type": "sonicpi",
-    "name": "glitch_robot1"
+    "type": "synth",
+    "name": "glitch-3"
    }
   },
   {
-   "id": "ext-glitch-ui",
+   "id": "bl-static-1",
    "category": "glitch",
-   "subtype": "glitch",
-   "title": "Digital glitch",
-   "title_cs": "Digitální glitch",
+   "subtype": "noise",
+   "title": "TV static",
+   "title_cs": "Šum televize",
    "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/interface-sounds",
-    "file": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
-    "entry": "Audio/glitch_002.ogg"
-   }
-  },
-  {
-   "id": "ext-glitch-wobble",
-   "category": "glitch",
-   "subtype": "glitch",
-   "title": "Choppy wobble",
-   "title_cs": "Trhané vlnění",
-   "from": {
-    "type": "commons",
-    "title": "File:Fast choppy wobbling.ogg"
-   }
+    "type": "synth",
+    "name": "static-1"
+   },
+   "starter": true
   },
   {
    "id": "oga-kenney-sci-fi-sounds-audio-computernoise-000",
@@ -1919,8 +1980,18 @@
     "file": "https://opengameart.org/sites/default/files/sci-fi_sounds.zip",
     "entry": "Audio/computerNoise_000.ogg"
    },
-   "starter": true,
    "pack": "Kenney Sci-fi Sounds"
+  },
+  {
+   "id": "bl-static-2",
+   "category": "glitch",
+   "subtype": "noise",
+   "title": "Radio noise",
+   "title_cs": "Šum rádia",
+   "from": {
+    "type": "synth",
+    "name": "static-2"
+   }
   },
   {
    "id": "ext-noise-static",
@@ -1946,27 +2017,16 @@
    "length": 5
   },
   {
-   "id": "ext-noise-interference",
+   "id": "bl-vhs-1",
    "category": "glitch",
-   "subtype": "noise",
-   "title": "Interference",
-   "title_cs": "Rušení",
+   "subtype": "vhs",
+   "title": "Tape stop",
+   "title_cs": "Zastavení pásky",
    "from": {
-    "type": "commons",
-    "title": "File:Electronic interference.ogg"
+    "type": "synth",
+    "name": "vhs-1"
    },
-   "length": 5
-  },
-  {
-   "id": "ext-noise-vinyl",
-   "category": "glitch",
-   "subtype": "noise",
-   "title": "Vinyl hiss",
-   "title_cs": "Šum desky",
-   "from": {
-    "type": "sonicpi",
-    "name": "vinyl_hiss"
-   }
+   "starter": true
   },
   {
    "id": "ext-vhs-deck",
@@ -1978,8 +2038,18 @@
     "type": "commons",
     "title": "File:VHS SFX.flac"
    },
-   "starter": true,
    "length": 6
+  },
+  {
+   "id": "bl-vhs-3",
+   "category": "glitch",
+   "subtype": "vhs",
+   "title": "Tape stop, short",
+   "title_cs": "Zastavení pásky, krátké",
+   "from": {
+    "type": "synth",
+    "name": "vhs-3"
+   }
   },
   {
    "id": "ext-vhs-tapedeck",
@@ -2005,6 +2075,18 @@
    }
   },
   {
+   "id": "bl-8bit-1",
+   "category": "glitch",
+   "subtype": "8bit",
+   "title": "8-bit coin",
+   "title_cs": "8-bit mince",
+   "from": {
+    "type": "synth",
+    "name": "8bit-1"
+   },
+   "starter": true
+  },
+  {
    "id": "ext-8bit-coin",
    "category": "glitch",
    "subtype": "8bit",
@@ -2015,8 +2097,18 @@
     "page": "https://opengameart.org/content/8-bit-sound-effect-pack-vol-001",
     "file": "https://opengameart.org/sites/default/files/8-bit%20Sound%20Effects%20Pack%20001.zip",
     "entry": "Coin 1.wav"
-   },
-   "starter": true
+   }
+  },
+  {
+   "id": "bl-8bit-2",
+   "category": "glitch",
+   "subtype": "8bit",
+   "title": "8-bit jump",
+   "title_cs": "8-bit skok",
+   "from": {
+    "type": "synth",
+    "name": "8bit-2"
+   }
   },
   {
    "id": "ext-8bit-jump",
@@ -2032,42 +2124,14 @@
    }
   },
   {
-   "id": "ext-8bit-powerup",
+   "id": "bl-8bit-3",
    "category": "glitch",
    "subtype": "8bit",
    "title": "8-bit power up",
    "title_cs": "8-bit power up",
    "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/8-bit-sound-effect-pack-vol-001",
-    "file": "https://opengameart.org/sites/default/files/8-bit%20Sound%20Effects%20Pack%20001.zip",
-    "entry": "Powerup 1.wav"
-   }
-  },
-  {
-   "id": "ext-8bit-nes-coin",
-   "category": "glitch",
-   "subtype": "8bit",
-   "title": "NES coin",
-   "title_cs": "NES mince",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/nes-sounds",
-    "file": "https://opengameart.org/sites/default/files/sounds_5.zip",
-    "entry": "sounds/coin.ogg"
-   }
-  },
-  {
-   "id": "ext-8bit-nes-jump",
-   "category": "glitch",
-   "subtype": "8bit",
-   "title": "NES jump",
-   "title_cs": "NES skok",
-   "from": {
-    "type": "oga",
-    "page": "https://opengameart.org/content/nes-sounds",
-    "file": "https://opengameart.org/sites/default/files/sounds_5.zip",
-    "entry": "sounds/jump.ogg"
+    "type": "synth",
+    "name": "8bit-3"
    }
   },
   {
