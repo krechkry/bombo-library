@@ -70,14 +70,6 @@
      "icon": "burst.fill"
     },
     {
-     "id": "reverse",
-     "name": {
-      "en": "Reverse",
-      "cs": "Reverse"
-     },
-     "icon": "backward.fill"
-    },
-    {
      "id": "hit",
      "name": {
       "en": "Hit",
@@ -668,8 +660,8 @@
    "id": "ext-whoosh-air-soft",
    "category": "whoosh",
    "subtype": "slow",
-   "title": "Soft air",
-   "title_cs": "Jemný vzduch",
+   "title": "Sharp air",
+   "title_cs": "Prudký vzduch",
    "from": {
     "type": "oga",
     "page": "https://opengameart.org/content/100-cc0-sfx-2",
@@ -739,6 +731,17 @@
    }
   },
   {
+   "id": "bl-reverse-1",
+   "category": "transition",
+   "subtype": "riser",
+   "title": "Reverse cymbal, short",
+   "title_cs": "Reverse činel, krátký",
+   "from": {
+    "type": "synth",
+    "name": "reverse-1"
+   }
+  },
+  {
    "id": "bl-riser-2",
    "category": "transition",
    "subtype": "riser",
@@ -750,6 +753,18 @@
    }
   },
   {
+   "id": "ext-reverse-cymbal",
+   "category": "transition",
+   "subtype": "riser",
+   "title": "Reverse cymbal",
+   "title_cs": "Reverse činel",
+   "from": {
+    "type": "sonicpi",
+    "name": "drum_cymbal_open"
+   },
+   "reverse": true
+  },
+  {
    "id": "ext-riser-finale",
    "category": "transition",
    "subtype": "riser",
@@ -759,6 +774,29 @@
     "type": "commons",
     "title": "File:Mini Crescente Finale.ogg"
    }
+  },
+  {
+   "id": "bl-reverse-2",
+   "category": "transition",
+   "subtype": "riser",
+   "title": "Reverse cymbal, long",
+   "title_cs": "Reverse činel, dlouhý",
+   "from": {
+    "type": "synth",
+    "name": "reverse-2"
+   }
+  },
+  {
+   "id": "ext-reverse-splash",
+   "category": "transition",
+   "subtype": "riser",
+   "title": "Reverse splash",
+   "title_cs": "Reverse splash",
+   "from": {
+    "type": "sonicpi",
+    "name": "drum_splash_hard"
+   },
+   "reverse": true
   },
   {
    "id": "bl-downer-1",
@@ -852,53 +890,6 @@
     "type": "sonicpi",
     "name": "bd_boom"
    }
-  },
-  {
-   "id": "bl-reverse-1",
-   "category": "transition",
-   "subtype": "reverse",
-   "title": "Reverse cymbal, short",
-   "title_cs": "Reverse činel, krátký",
-   "from": {
-    "type": "synth",
-    "name": "reverse-1"
-   },
-   "starter": true
-  },
-  {
-   "id": "ext-reverse-cymbal",
-   "category": "transition",
-   "subtype": "reverse",
-   "title": "Reverse cymbal",
-   "title_cs": "Reverse činel",
-   "from": {
-    "type": "sonicpi",
-    "name": "drum_cymbal_open"
-   },
-   "reverse": true
-  },
-  {
-   "id": "bl-reverse-2",
-   "category": "transition",
-   "subtype": "reverse",
-   "title": "Reverse cymbal, long",
-   "title_cs": "Reverse činel, dlouhý",
-   "from": {
-    "type": "synth",
-    "name": "reverse-2"
-   }
-  },
-  {
-   "id": "ext-reverse-splash",
-   "category": "transition",
-   "subtype": "reverse",
-   "title": "Reverse splash",
-   "title_cs": "Reverse činel, krátký",
-   "from": {
-    "type": "sonicpi",
-    "name": "drum_splash_hard"
-   },
-   "reverse": true
   },
   {
    "id": "bl-hit-1",
