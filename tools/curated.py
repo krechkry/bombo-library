@@ -40,7 +40,6 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build  # noqa: E402
 from build import oga_page, commons, REC_OK, REC_US_ONLY, CC0_URL, PD_URL  # noqa: E402
-import synth  # noqa: E402
 
 TODAY = datetime.date.today().isoformat()
 CACHE = os.environ.get("BOMBO_CACHE")   # local runs: keep downloaded originals between runs
@@ -48,7 +47,7 @@ CACHE = os.environ.get("BOMBO_CACHE")   # local runs: keep downloaded originals 
 
 def get(url):
     """Download (pages are never cached, audio files are when BOMBO_CACHE is set)."""
-    audio = url.lower().split("?")[0].endswith(build.AUDIO_EXT + (".zip",))
+    audio = url.lower().split("?")[0].endswith(build.AUDIO_EXT + (".zip", ".7z"))
     if CACHE and audio:
         import hashlib
         p = os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest())
@@ -145,6 +144,7 @@ def fetch(it, work):
     kind = src["type"]
     ext = ".wav"
     if kind == "synth":
+        import synth
         path = synth.make(src["name"], work)
         return path, "CC0-1.0", CC0_URL, "Bombo Library", \
             "https://github.com/krechkry/bombo-library/blob/main/tools/synth.py", None
@@ -153,7 +153,16 @@ def fetch(it, work):
         url = src["file"]
         if url not in files:
             raise ValueError(f"{url} is not a file of {src['page']}")
-        if src.get("entry"):
+        if src.get("entry") and url.lower().endswith(".7z"):
+            arc = os.path.join(work, "arc-" + str(abs(hash(url))) + ".7z")
+            if not os.path.exists(arc):
+                open(arc, "wb").write(get(url))
+            r = subprocess.run(["bsdtar", "-xOf", arc, src["entry"]], capture_output=True)
+            if r.returncode or not r.stdout:
+                raise ValueError(f"{src['entry']} not in {url}")
+            data = r.stdout
+            ext = os.path.splitext(src["entry"])[1].lower()
+        elif src.get("entry"):
             if url not in _zips:
                 _zips[url] = zipfile.ZipFile(io.BytesIO(get(url)))
             data = _zips[url].read(src["entry"])
@@ -184,7 +193,10 @@ def fetch(it, work):
         readme = get(SONICPI + "README.md").decode("utf-8", "replace")
         if "Creative Commons 0" not in readme:
             raise ValueError("Sonic Pi samples README no longer says Creative Commons 0")
-        m = re.search(r"`:" + re.escape(src["name"]) + r"`\s*-\s*(https?://\S+)", readme)
+        names = [src["name"], re.sub(r"(\D)(\d+)$", r"\1_\2", src["name"])]   # perc_impact1 is :perc_impact_1
+        m = None
+        for n in names:
+            m = m or re.search(r"`:" + re.escape(n) + r"`\s*-\s*(https?://\S+)", readme)
         if not m:
             raise ValueError(f"Sonic Pi README has no source for {src['name']}")
         orig = m.group(1).replace("http://www.", "https://").replace("http://", "https://")
@@ -295,6 +307,8 @@ def process(it, path, kind, work, out_audio):
     """-> (duration, bytes)"""
     x = decode(path, it.get("start"), it.get("length"))
     x = trim(x)
+    if it.get("reverse"):   # a real recording played backwards (a reverse cymbal)
+        x = trim(x[::-1].copy())
     if it.get("length") or it.get("start"):
         x = fades(x, 0.01 if it.get("start") else 0.002, 0.3 if kind != "sfx" else 0.05)
     else:
@@ -337,7 +351,7 @@ def page(cats, items, report_lines, starter_ids):
            f"<p class=note>Kurátorský výběr pro střih videa ({TODAY}). {sum(1 for m in items if m['kind']=='sfx')} "
            f"efektů, {sum(1 for m in items if m['kind']=='music')} skladeb, vše CC0 nebo volné dílo. Pořadí je "
            "stejné jako v appce. Hvězdička = je v appce i bez internetu (startovní sada). Zdroj a licence je u "
-           "každého zvuku. <b>Syntetické</b> zvuky vyrobil skript tools/synth.py (žádná nahrávka, CC0).</p><nav>"]
+           "každého zvuku. Jen skutečné nahrávky a zvuky z volných balíků, nic vyrobeného skriptem ani AI.</p><nav>"]
     for kind, label in (("sfx", "Efekty"), ("music", "Hudba")):
         out.append(f"<b>{label}:</b> ")
         for c in cats:
@@ -378,6 +392,8 @@ def main():
     ap.add_argument("--out", default="site/v2")
     ap.add_argument("--list", default="curated.json")
     ap.add_argument("--only", nargs="*")
+    ap.add_argument("--reuse", help="a finished site/v2 folder: items already there are taken over, not rebuilt "
+                                    "(local runs only; the published build always rebuilds everything)")
     a = ap.parse_args()
     cur = json.load(open(a.list))
     cats = cur["categories"]
@@ -387,6 +403,9 @@ def main():
     os.makedirs(audio, exist_ok=True)
     work = tempfile.mkdtemp(prefix="bombo-v2-")
     report, items, seen = [], [], set()
+    reuse = {}
+    if a.reuse:
+        reuse = {m["id"]: m for m in json.load(open(os.path.join(a.reuse, "manifest.json")))["items"]}
     todo = [it for it in cur["items"] if not a.only or it["id"] in a.only]
     for n, it in enumerate(todo):
         if it["id"] in seen:
@@ -394,6 +413,15 @@ def main():
         seen.add(it["id"])
         kind = cat_kind[it["category"]]
         log(f"[{n + 1}/{len(todo)}] {it['id']}")
+        if a.reuse and it["id"] in reuse:
+            old = reuse[it["id"]]
+            shutil.copy(os.path.join(a.reuse, old["file"]), os.path.join(audio, it["id"] + ".m4a"))
+            old.update({"title": it["title"], "category": it["category"], "subtype": it.get("subtype"),
+                        "order": len(items)})
+            if it.get("title_cs"):
+                old["titles"] = {"cs": it["title_cs"]}
+            items.append(old)
+            continue
         try:
             path, lic, lic_url, author, source, file_url = fetch(it, work)
             dur, size, mono = process(it, path, kind, work, audio)

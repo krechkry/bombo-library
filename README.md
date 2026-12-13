@@ -19,8 +19,9 @@ for video editing instead of hundreds of game sounds (why: `audit-2026-12.md`).
   shows them in this order, not by the alphabet. Built by `tools/curated.py` into `site/v2` (`manifest.json`
   version 2, `starter.json`, `report.md`, `index.html` = a page to listen to everything).
 - Sources: OpenGameArt (CC0 checked on the page), archive.org (the item's `licenseurl` must be CC0 or the public
-  domain mark), Wikimedia Commons (CC0 or released into the public domain by the author), and sounds made by
-  `tools/synth.py` from plain math (no recording, CC0, author "Bombo Library").
+  domain mark), Wikimedia Commons (CC0 or released into the public domain by the author), Free Music Archive
+  (CC0 1.0 on the track page, not AI generated) and Sonic Pi samples (CC0). Only real recordings and sounds from
+  free packs made by people: nothing generated (Krystof, 2026-12-13). `tools/synth.py` is kept but not used.
 - Effects are trimmed and brought to the same loudness (peak at most -1 dBFS), music and ambiences normalized to
   -16 / -20 LUFS (two passes), AAC, mono when the source is mono.
 - Manifest version 2 adds `categories` (`id`, `kind`, `name` {en, cs}, `subtypes`) and per item `subtype`, `order`,
