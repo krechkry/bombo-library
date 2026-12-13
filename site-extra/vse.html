@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bombo Library: všechno najednou</title>
+<style>
+  :root { --lime: #e6ff6b; --bg: #0b0d0f; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: #fff;
+    font-family: -apple-system, system-ui, sans-serif; overflow: hidden; }
+  main { height: 100%; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; gap: 28px; padding: 24px; text-align: center; }
+  h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: .02em; opacity: .9; }
+  #go { width: min(78vw, 340px); aspect-ratio: 1; border-radius: 50%; border: 0;
+    background: var(--lime); color: #000; font-size: 30px; font-weight: 900; line-height: 1.1;
+    box-shadow: 0 0 60px rgba(230,255,107,.35); transition: transform .08s; }
+  #go:active { transform: scale(.96); }
+  #go:disabled { opacity: .45; }
+  #count { font-size: 88px; font-weight: 900; color: var(--lime); font-variant-numeric: tabular-nums; min-height: 1em; }
+  #status { font-size: 17px; opacity: .75; min-height: 1.3em; }
+  #names { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
+  #names span { position: absolute; font-weight: 800; color: var(--lime); white-space: nowrap;
+    font-size: 15px; opacity: 0; transition: opacity .6s; }
+  #names span.on { opacity: .55; }
+  .row { display: flex; gap: 12px; }
+  .small { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.35);
+    border-radius: 999px; padding: 10px 18px; font-size: 15px; font-weight: 700; }
+  body.clean h1, body.clean .row, body.clean #status { visibility: hidden; }
+</style>
+</head>
+<body>
+<div id="names"></div>
+<main>
+  <h1>BOMBO LIBRARY</h1>
+  <button id="go" disabled>Načítám…</button>
+  <div id="count"></div>
+  <div id="status">Připravuju zvuky</div>
+  <div class="row">
+    <button class="small" id="stop">Zastavit</button>
+    <button class="small" id="clean">Čistá obrazovka</button>
+  </div>
+</main>
+<script>
+// Plays every sound effect of the curated library (no music) at the same moment.
+// Reads v2/manifest.json, so it always matches the live library.
+const go = document.getElementById('go'), count = document.getElementById('count'),
+      status = document.getElementById('status'), names = document.getElementById('names');
+let ctx, buffers = [], playing = [];
+
+async function load() {
+  const m = await (await fetch('v2/manifest.json', {cache: 'no-store'})).json();
+  const sfx = m.items.filter(i => i.kind === 'sfx');
+  ctx = new (window.AudioContext || window.webkitAudioContext)();
+  let done = 0;
+  await Promise.all(sfx.map(async it => {
+    try {
+      const data = await (await fetch('v2/' + it.file)).arrayBuffer();
+      const buf = await new Promise((ok, no) => ctx.decodeAudioData(data, ok, no));
+      buffers.push({buf, name: (it.titles && it.titles.cs) || it.title});
+    } catch (e) { console.warn('skip', it.file, e); }
+    done++; go.textContent = 'Načítám ' + done + '/' + sfx.length;
+  }));
+  go.disabled = false;
+  go.innerHTML = 'PUSTIT<br>VŠECHNO';
+  status.textContent = buffers.length + ' zvukových efektů najednou';
+}
+
+function stopAll() {
+  playing.forEach(s => { try { s.stop(); } catch (e) {} });
+  playing = []; count.textContent = ''; names.innerHTML = '';
+}
+
+function play() {
+  ctx.resume();
+  stopAll();
+  // one bus: quiet master and a limiter, so 160 sounds don't just clip into noise
+  const comp = ctx.createDynamicsCompressor();
+  comp.threshold.value = -18; comp.knee.value = 12; comp.ratio.value = 12;
+  comp.attack.value = 0.003; comp.release.value = 0.25;
+  const master = ctx.createGain(); master.gain.value = 0.35;
+  master.connect(comp).connect(ctx.destination);
+  const t = ctx.currentTime + 0.08;
+  buffers.forEach(({buf, name}) => {
+    const s = ctx.createBufferSource(); s.buffer = buf;
+    const g = ctx.createGain(); g.gain.value = 0.5;
+    s.connect(g).connect(master);
+    const tag = document.createElement('span');
+    tag.textContent = name;
+    tag.style.left = (Math.random() * 80) + 'vw';
+    tag.style.top = (Math.random() * 92) + 'vh';
+    names.appendChild(tag);
+    requestAnimationFrame(() => tag.classList.add('on'));
+    s.onended = () => {
+      playing = playing.filter(x => x !== s);
+      tag.classList.remove('on'); setTimeout(() => tag.remove(), 700);
+      count.textContent = playing.length ? playing.length : '';
+      if (!playing.length) status.textContent = 'Hotovo. Celá knihovna, CC0.';
+    };
+    s.start(t); playing.push(s);
+  });
+  count.textContent = playing.length;
+  status.textContent = 'ještě hraje';
+}
+
+go.onclick = play;
+document.getElementById('stop').onclick = stopAll;
+document.getElementById('clean').onclick = () => document.body.classList.toggle('clean');
+load().catch(e => { go.textContent = 'Chyba'; status.textContent = String(e); });
+</script>
+</body>
+</html>
