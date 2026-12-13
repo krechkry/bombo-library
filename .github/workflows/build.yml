@@ -1,13 +1,14 @@
 name: Build the library
 
 # Downloads every source in sources.json, keeps only CC0 / public domain files, converts them to AAC (.m4a),
-# writes manifest.json and publishes everything on GitHub Pages. Nothing is committed: the audio lives only
+# writes manifest.json and publishes everything on GitHub Pages. The curated library (curated.json, version 2)
+# goes to v2/ next to it: the first library stays at the root for older app builds. Nothing is committed: the audio lives only
 # in the Pages site, so the repo stays small.
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [sources.json, "tools/**", "site-extra/**", .github/workflows/build.yml]
+    paths: [sources.json, curated.json, "tools/**", "site-extra/**", .github/workflows/build.yml]
   schedule:
     - cron: "17 4 1 * *"   # once a month: every license is checked again
 
@@ -23,19 +24,25 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
       - name: ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Python packages (curated build and the made sounds)
+        run: pip install --quiet numpy scipy
       - name: Build
         run: python3 tools/build.py --out site
+      - name: Build the curated library (v2)
+        run: python3 tools/curated.py --out site/v2
       - name: Pages files
         run: |
           cp site-extra/* site/
           cp README.md site/
           echo "### Bombo Library" >> "$GITHUB_STEP_SUMMARY"
           head -3 site/report.md | tail -1 >> "$GITHUB_STEP_SUMMARY"
+          echo "### Curated (v2)" >> "$GITHUB_STEP_SUMMARY"
+          head -3 site/v2/report.md | tail -1 >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

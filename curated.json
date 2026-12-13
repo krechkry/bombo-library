@@ -1,0 +1,4062 @@
+{
+ "note": "The curated Bombo Library (version 2), built by tools/curated.py into site/v2. Categories and items are in the curator's order (the app shows them in this order, not by the alphabet). Every source is checked again on every build. 'synth' sounds are made by tools/synth.py (CC0).",
+ "categories": [
+  {
+   "id": "whoosh",
+   "kind": "sfx",
+   "name": {
+    "en": "Swooshes & whooshes",
+    "cs": "Swooshe a whooshe"
+   },
+   "subtypes": [
+    {
+     "id": "fast",
+     "name": {
+      "en": "Fast",
+      "cs": "Rychlé"
+     }
+    },
+    {
+     "id": "slow",
+     "name": {
+      "en": "Slow",
+      "cs": "Pomalé"
+     }
+    },
+    {
+     "id": "transition",
+     "name": {
+      "en": "For a transition",
+      "cs": "Do přechodu"
+     }
+    }
+   ]
+  },
+  {
+   "id": "transition",
+   "kind": "sfx",
+   "name": {
+    "en": "Transitions",
+    "cs": "Přechody"
+   },
+   "subtypes": [
+    {
+     "id": "riser",
+     "name": {
+      "en": "Riser",
+      "cs": "Riser"
+     }
+    },
+    {
+     "id": "downer",
+     "name": {
+      "en": "Downer",
+      "cs": "Downer"
+     }
+    },
+    {
+     "id": "impact",
+     "name": {
+      "en": "Impact",
+      "cs": "Impact"
+     }
+    },
+    {
+     "id": "reverse",
+     "name": {
+      "en": "Reverse",
+      "cs": "Reverse"
+     }
+    },
+    {
+     "id": "hit",
+     "name": {
+      "en": "Hit",
+      "cs": "Hit"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ui",
+   "kind": "sfx",
+   "name": {
+    "en": "Clicks & UI",
+    "cs": "Kliky a UI"
+   },
+   "subtypes": [
+    {
+     "id": "click",
+     "name": {
+      "en": "Click",
+      "cs": "Klik"
+     }
+    },
+    {
+     "id": "pop",
+     "name": {
+      "en": "Pop",
+      "cs": "Pop"
+     }
+    },
+    {
+     "id": "bubble",
+     "name": {
+      "en": "Bubble",
+      "cs": "Bublina"
+     }
+    },
+    {
+     "id": "notification",
+     "name": {
+      "en": "Notification",
+      "cs": "Notifikace"
+     }
+    },
+    {
+     "id": "typing",
+     "name": {
+      "en": "Typing",
+      "cs": "Psaní na klávesnici"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mechanical",
+   "kind": "sfx",
+   "name": {
+    "en": "Mechanical",
+    "cs": "Mechanické"
+   },
+   "subtypes": [
+    {
+     "id": "shutter",
+     "name": {
+      "en": "Camera shutter",
+      "cs": "Závěrka foťáku"
+     }
+    },
+    {
+     "id": "switch",
+     "name": {
+      "en": "Switch",
+      "cs": "Vypínač"
+     }
+    },
+    {
+     "id": "motor",
+     "name": {
+      "en": "Motor",
+      "cs": "Motor"
+     }
+    },
+    {
+     "id": "door",
+     "name": {
+      "en": "Door",
+      "cs": "Dveře"
+     }
+    },
+    {
+     "id": "zip",
+     "name": {
+      "en": "Zip",
+      "cs": "Zip"
+     }
+    },
+    {
+     "id": "clock",
+     "name": {
+      "en": "Clock",
+      "cs": "Hodiny"
+     }
+    }
+   ]
+  },
+  {
+   "id": "film",
+   "kind": "sfx",
+   "name": {
+    "en": "Cinematic",
+    "cs": "Filmové"
+   },
+   "subtypes": [
+    {
+     "id": "braam",
+     "name": {
+      "en": "Braam",
+      "cs": "Braam"
+     }
+    },
+    {
+     "id": "drone",
+     "name": {
+      "en": "Drone",
+      "cs": "Dron"
+     }
+    },
+    {
+     "id": "tension",
+     "name": {
+      "en": "Tension",
+      "cs": "Napětí"
+     }
+    },
+    {
+     "id": "explosion",
+     "name": {
+      "en": "Explosion",
+      "cs": "Výbuch"
+     }
+    },
+    {
+     "id": "ticking",
+     "name": {
+      "en": "Ticking",
+      "cs": "Tikání"
+     }
+    }
+   ]
+  },
+  {
+   "id": "comic",
+   "kind": "sfx",
+   "name": {
+    "en": "Comic & meme",
+    "cs": "Komické a meme"
+   },
+   "subtypes": [
+    {
+     "id": "boing",
+     "name": {
+      "en": "Boing",
+      "cs": "Boing"
+     }
+    },
+    {
+     "id": "cartoon",
+     "name": {
+      "en": "Cartoon",
+      "cs": "Cartoon"
+     }
+    },
+    {
+     "id": "fail",
+     "name": {
+      "en": "Fail",
+      "cs": "Fail"
+     }
+    },
+    {
+     "id": "scratch",
+     "name": {
+      "en": "Vinyl scratch",
+      "cs": "Vinyl scratch"
+     }
+    },
+    {
+     "id": "rimshot",
+     "name": {
+      "en": "Rimshot",
+      "cs": "Rimshot"
+     }
+    }
+   ]
+  },
+  {
+   "id": "glitch",
+   "kind": "sfx",
+   "name": {
+    "en": "Glitch & digital",
+    "cs": "Glitch a digitální"
+   },
+   "subtypes": [
+    {
+     "id": "glitch",
+     "name": {
+      "en": "Glitch",
+      "cs": "Glitch"
+     }
+    },
+    {
+     "id": "noise",
+     "name": {
+      "en": "Noise",
+      "cs": "Šum"
+     }
+    },
+    {
+     "id": "vhs",
+     "name": {
+      "en": "VHS & tape",
+      "cs": "VHS a páska"
+     }
+    },
+    {
+     "id": "8bit",
+     "name": {
+      "en": "8-bit",
+      "cs": "8-bit"
+     }
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "kind": "sfx",
+   "name": {
+    "en": "People",
+    "cs": "Lidé"
+   },
+   "subtypes": [
+    {
+     "id": "laugh",
+     "name": {
+      "en": "Laughter",
+      "cs": "Smích"
+     }
+    },
+    {
+     "id": "applause",
+     "name": {
+      "en": "Applause",
+      "cs": "Potlesk"
+     }
+    },
+    {
+     "id": "wow",
+     "name": {
+      "en": "Wow & cheer",
+      "cs": "Wow a jásot"
+     }
+    },
+    {
+     "id": "breath",
+     "name": {
+      "en": "Breath",
+      "cs": "Nádech"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ambience",
+   "kind": "sfx",
+   "name": {
+    "en": "Ambiences",
+    "cs": "Atmosféry"
+   },
+   "subtypes": [
+    {
+     "id": "city",
+     "name": {
+      "en": "City",
+      "cs": "Město"
+     }
+    },
+    {
+     "id": "nature",
+     "name": {
+      "en": "Nature",
+      "cs": "Příroda"
+     }
+    },
+    {
+     "id": "rain",
+     "name": {
+      "en": "Rain",
+      "cs": "Déšť"
+     }
+    },
+    {
+     "id": "crowd",
+     "name": {
+      "en": "Crowd",
+      "cs": "Dav"
+     }
+    },
+    {
+     "id": "office",
+     "name": {
+      "en": "Office",
+      "cs": "Kancelář"
+     }
+    }
+   ]
+  },
+  {
+   "id": "corporate",
+   "kind": "music",
+   "name": {
+    "en": "Corporate",
+    "cs": "Korporát"
+   }
+  },
+  {
+   "id": "pop",
+   "kind": "music",
+   "name": {
+    "en": "Pop",
+    "cs": "Pop"
+   }
+  },
+  {
+   "id": "hiphop",
+   "kind": "music",
+   "name": {
+    "en": "Hip-hop beat",
+    "cs": "Hip-hop beat"
+   }
+  },
+  {
+   "id": "trap",
+   "kind": "music",
+   "name": {
+    "en": "Trap beat",
+    "cs": "Trap beat"
+   }
+  },
+  {
+   "id": "lofi",
+   "kind": "music",
+   "name": {
+    "en": "Lo-fi",
+    "cs": "Lo-fi"
+   }
+  },
+  {
+   "id": "dnb",
+   "kind": "music",
+   "name": {
+    "en": "Drum and bass",
+    "cs": "Drum and bass"
+   }
+  },
+  {
+   "id": "electronic",
+   "kind": "music",
+   "name": {
+    "en": "Electronic",
+    "cs": "Elektronická"
+   }
+  },
+  {
+   "id": "rock",
+   "kind": "music",
+   "name": {
+    "en": "Rock",
+    "cs": "Rock"
+   }
+  },
+  {
+   "id": "punk",
+   "kind": "music",
+   "name": {
+    "en": "Punk",
+    "cs": "Punk"
+   }
+  },
+  {
+   "id": "metal",
+   "kind": "music",
+   "name": {
+    "en": "Metal",
+    "cs": "Metal"
+   }
+  },
+  {
+   "id": "jazz",
+   "kind": "music",
+   "name": {
+    "en": "Jazz",
+    "cs": "Jazz"
+   }
+  },
+  {
+   "id": "swing",
+   "kind": "music",
+   "name": {
+    "en": "Swing",
+    "cs": "Swing"
+   }
+  },
+  {
+   "id": "acoustic",
+   "kind": "music",
+   "name": {
+    "en": "Acoustic",
+    "cs": "Akustická"
+   }
+  },
+  {
+   "id": "cinematic",
+   "kind": "music",
+   "name": {
+    "en": "Cinematic",
+    "cs": "Cinematic"
+   }
+  },
+  {
+   "id": "ambient",
+   "kind": "music",
+   "name": {
+    "en": "Ambient",
+    "cs": "Ambient"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "bl-whoosh-fast-1",
+   "category": "whoosh",
+   "subtype": "fast",
+   "title": "Fast whoosh",
+   "title_cs": "Rychlý whoosh",
+   "from": {
+    "type": "synth",
+    "name": "whoosh-fast-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-whoosh-fast-2",
+   "category": "whoosh",
+   "subtype": "fast",
+   "title": "Fast whoosh, bright",
+   "title_cs": "Rychlý whoosh, ostrý",
+   "from": {
+    "type": "synth",
+    "name": "whoosh-fast-2"
+   }
+  },
+  {
+   "id": "bl-whoosh-fast-3",
+   "category": "whoosh",
+   "subtype": "fast",
+   "title": "Fast whoosh, deep",
+   "title_cs": "Rychlý whoosh, hluboký",
+   "from": {
+    "type": "synth",
+    "name": "whoosh-fast-3"
+   }
+  },
+  {
+   "id": "oga-swishes-sound-pack-swishes-swish-8",
+   "category": "whoosh",
+   "subtype": "fast",
+   "title": "Swish, short",
+   "title_cs": "Švih, krátký",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/swishes-sound-pack",
+    "file": "https://opengameart.org/sites/default/files/swishes.zip",
+    "entry": "swishes/swish-8.wav"
+   },
+   "starter": true,
+   "pack": "Swishes Sound Pack"
+  },
+  {
+   "id": "oga-swishes-sound-pack-swishes-swish-10",
+   "category": "whoosh",
+   "subtype": "fast",
+   "title": "Swish, sharp",
+   "title_cs": "Švih, ostrý",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/swishes-sound-pack",
+    "file": "https://opengameart.org/sites/default/files/swishes.zip",
+    "entry": "swishes/swish-10.wav"
+   },
+   "pack": "Swishes Sound Pack"
+  },
+  {
+   "id": "bl-whoosh-slow-1",
+   "category": "whoosh",
+   "subtype": "slow",
+   "title": "Slow whoosh",
+   "title_cs": "Pomalý whoosh",
+   "from": {
+    "type": "synth",
+    "name": "whoosh-slow-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-whoosh-slow-2",
+   "category": "whoosh",
+   "subtype": "slow",
+   "title": "Slow whoosh, wide",
+   "title_cs": "Pomalý whoosh, široký",
+   "from": {
+    "type": "synth",
+    "name": "whoosh-slow-2"
+   }
+  },
+  {
+   "id": "bl-whoosh-slow-3",
+   "category": "whoosh",
+   "subtype": "slow",
+   "title": "Slow whoosh, airy",
+   "title_cs": "Pomalý whoosh, vzdušný",
+   "from": {
+    "type": "synth",
+    "name": "whoosh-slow-3"
+   }
+  },
+  {
+   "id": "oga-air-whoosh-whoosh2-0",
+   "category": "whoosh",
+   "subtype": "slow",
+   "title": "Air whoosh",
+   "title_cs": "Vzduch, whoosh",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/air-whoosh",
+    "file": "https://opengameart.org/sites/default/files/whoosh2_0.wav"
+   }
+  },
+  {
+   "id": "bl-whoosh-transition-1",
+   "category": "whoosh",
+   "subtype": "transition",
+   "title": "Whoosh into hit",
+   "title_cs": "Whoosh do úderu",
+   "from": {
+    "type": "synth",
+    "name": "whoosh-transition-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-whoosh-transition-2",
+   "category": "whoosh",
+   "subtype": "transition",
+   "title": "Whoosh transition",
+   "title_cs": "Whoosh přechod",
+   "from": {
+    "type": "synth",
+    "name": "whoosh-transition-2"
+   }
+  },
+  {
+   "id": "bl-whoosh-transition-3",
+   "category": "whoosh",
+   "subtype": "transition",
+   "title": "Whoosh pass by",
+   "title_cs": "Whoosh kolem",
+   "from": {
+    "type": "synth",
+    "name": "whoosh-transition-3"
+   }
+  },
+  {
+   "id": "bl-riser-1",
+   "category": "transition",
+   "subtype": "riser",
+   "title": "Riser 2 s",
+   "title_cs": "Riser 2 s",
+   "from": {
+    "type": "synth",
+    "name": "riser-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-riser-2",
+   "category": "transition",
+   "subtype": "riser",
+   "title": "Riser 4 s",
+   "title_cs": "Riser 4 s",
+   "from": {
+    "type": "synth",
+    "name": "riser-2"
+   }
+  },
+  {
+   "id": "bl-riser-3",
+   "category": "transition",
+   "subtype": "riser",
+   "title": "Riser 8 s",
+   "title_cs": "Riser 8 s",
+   "from": {
+    "type": "synth",
+    "name": "riser-3"
+   }
+  },
+  {
+   "id": "bl-riser-4",
+   "category": "transition",
+   "subtype": "riser",
+   "title": "Noise riser 3 s",
+   "title_cs": "Šumový riser 3 s",
+   "from": {
+    "type": "synth",
+    "name": "riser-4"
+   }
+  },
+  {
+   "id": "bl-riser-5",
+   "category": "transition",
+   "subtype": "riser",
+   "title": "Noise riser 6 s",
+   "title_cs": "Šumový riser 6 s",
+   "from": {
+    "type": "synth",
+    "name": "riser-5"
+   }
+  },
+  {
+   "id": "bl-downer-1",
+   "category": "transition",
+   "subtype": "downer",
+   "title": "Downlifter, short",
+   "title_cs": "Downer, krátký",
+   "from": {
+    "type": "synth",
+    "name": "downer-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-downer-2",
+   "category": "transition",
+   "subtype": "downer",
+   "title": "Downlifter, long",
+   "title_cs": "Downer, dlouhý",
+   "from": {
+    "type": "synth",
+    "name": "downer-2"
+   }
+  },
+  {
+   "id": "bl-downer-3",
+   "category": "transition",
+   "subtype": "downer",
+   "title": "Noise downlifter",
+   "title_cs": "Šumový downer",
+   "from": {
+    "type": "synth",
+    "name": "downer-3"
+   }
+  },
+  {
+   "id": "bl-impact-1",
+   "category": "transition",
+   "subtype": "impact",
+   "title": "Boom",
+   "title_cs": "Boom",
+   "from": {
+    "type": "synth",
+    "name": "impact-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-impact-2",
+   "category": "transition",
+   "subtype": "impact",
+   "title": "Deep boom",
+   "title_cs": "Hluboký boom",
+   "from": {
+    "type": "synth",
+    "name": "impact-2"
+   }
+  },
+  {
+   "id": "bl-impact-3",
+   "category": "transition",
+   "subtype": "impact",
+   "title": "Punchy impact",
+   "title_cs": "Úderný impact",
+   "from": {
+    "type": "synth",
+    "name": "impact-3"
+   }
+  },
+  {
+   "id": "oga-kenney-sci-fi-sounds-audio-lowfrequency-explosion-001",
+   "category": "transition",
+   "subtype": "impact",
+   "title": "Low boom",
+   "title_cs": "Nízký boom",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/sci-fi-sounds",
+    "file": "https://opengameart.org/sites/default/files/sci-fi_sounds.zip",
+    "entry": "Audio/lowFrequency_explosion_001.ogg"
+   },
+   "pack": "Kenney Sci-fi Sounds"
+  },
+  {
+   "id": "bl-reverse-1",
+   "category": "transition",
+   "subtype": "reverse",
+   "title": "Reverse cymbal, short",
+   "title_cs": "Reverse činel, krátký",
+   "from": {
+    "type": "synth",
+    "name": "reverse-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-reverse-2",
+   "category": "transition",
+   "subtype": "reverse",
+   "title": "Reverse cymbal, long",
+   "title_cs": "Reverse činel, dlouhý",
+   "from": {
+    "type": "synth",
+    "name": "reverse-2"
+   }
+  },
+  {
+   "id": "bl-reverse-3",
+   "category": "transition",
+   "subtype": "reverse",
+   "title": "Reverse swell",
+   "title_cs": "Reverse nádech",
+   "from": {
+    "type": "synth",
+    "name": "reverse-3"
+   }
+  },
+  {
+   "id": "bl-hit-1",
+   "category": "transition",
+   "subtype": "hit",
+   "title": "Cinematic hit",
+   "title_cs": "Filmový hit",
+   "from": {
+    "type": "synth",
+    "name": "hit-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-hit-2",
+   "category": "transition",
+   "subtype": "hit",
+   "title": "Metal hit",
+   "title_cs": "Kovový hit",
+   "from": {
+    "type": "synth",
+    "name": "hit-2"
+   }
+  },
+  {
+   "id": "bl-hit-3",
+   "category": "transition",
+   "subtype": "hit",
+   "title": "Trailer hit",
+   "title_cs": "Trailerový hit",
+   "from": {
+    "type": "synth",
+    "name": "hit-3"
+   }
+  },
+  {
+   "id": "oga-100-cc0-sfx-gong-01",
+   "category": "transition",
+   "subtype": "hit",
+   "title": "Gong",
+   "title_cs": "Gong",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/100-cc0-sfx",
+    "file": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+    "entry": "gong_01.ogg"
+   },
+   "pack": "100 CC0 SFX"
+  },
+  {
+   "id": "oga-kenney-interface-sounds-audio-click-001",
+   "category": "ui",
+   "subtype": "click",
+   "title": "Click",
+   "title_cs": "Klik",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/interface-sounds",
+    "file": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+    "entry": "Audio/click_001.ogg"
+   },
+   "starter": true,
+   "pack": "Kenney Interface Sounds"
+  },
+  {
+   "id": "oga-kenney-ui-audio-click1",
+   "category": "ui",
+   "subtype": "click",
+   "title": "Click, soft",
+   "title_cs": "Klik, jemný",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+    "file": "https://opengameart.org/sites/default/files/UI_SFX_Set.zip",
+    "entry": "click1.wav"
+   },
+   "pack": "Kenney UI Audio"
+  },
+  {
+   "id": "oga-kenney-ui-audio-mouseclick1",
+   "category": "ui",
+   "subtype": "click",
+   "title": "Mouse click",
+   "title_cs": "Klik myší",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+    "file": "https://opengameart.org/sites/default/files/UI_SFX_Set.zip",
+    "entry": "mouseclick1.wav"
+   },
+   "pack": "Kenney UI Audio"
+  },
+  {
+   "id": "bl-pop-1",
+   "category": "ui",
+   "subtype": "pop",
+   "title": "Pop",
+   "title_cs": "Pop",
+   "from": {
+    "type": "synth",
+    "name": "pop-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-pop-2",
+   "category": "ui",
+   "subtype": "pop",
+   "title": "Pop, low",
+   "title_cs": "Pop, hluboký",
+   "from": {
+    "type": "synth",
+    "name": "pop-2"
+   }
+  },
+  {
+   "id": "bl-pop-3",
+   "category": "ui",
+   "subtype": "pop",
+   "title": "Pop, high",
+   "title_cs": "Pop, vysoký",
+   "from": {
+    "type": "synth",
+    "name": "pop-3"
+   }
+  },
+  {
+   "id": "oga-silly-sound-effects-bloop",
+   "category": "ui",
+   "subtype": "pop",
+   "title": "Bloop",
+   "title_cs": "Bloop",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/silly-sound-effects",
+    "file": "https://opengameart.org/sites/default/files/bloop.mp3"
+   }
+  },
+  {
+   "id": "bl-bubble-1",
+   "category": "ui",
+   "subtype": "bubble",
+   "title": "Bubbles",
+   "title_cs": "Bublinky",
+   "from": {
+    "type": "synth",
+    "name": "bubble-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-bubble-2",
+   "category": "ui",
+   "subtype": "bubble",
+   "title": "Bubble",
+   "title_cs": "Bublina",
+   "from": {
+    "type": "synth",
+    "name": "bubble-2"
+   }
+  },
+  {
+   "id": "bl-ding-1",
+   "category": "ui",
+   "subtype": "notification",
+   "title": "Notification",
+   "title_cs": "Notifikace",
+   "from": {
+    "type": "synth",
+    "name": "ding-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-ding-2",
+   "category": "ui",
+   "subtype": "notification",
+   "title": "Ding",
+   "title_cs": "Cink",
+   "from": {
+    "type": "synth",
+    "name": "ding-2"
+   }
+  },
+  {
+   "id": "bl-ding-3",
+   "category": "ui",
+   "subtype": "notification",
+   "title": "Message",
+   "title_cs": "Zpráva",
+   "from": {
+    "type": "synth",
+    "name": "ding-3"
+   }
+  },
+  {
+   "id": "bl-ding-4",
+   "category": "ui",
+   "subtype": "notification",
+   "title": "Alert",
+   "title_cs": "Upozornění",
+   "from": {
+    "type": "synth",
+    "name": "ding-4"
+   }
+  },
+  {
+   "id": "oga-kenney-interface-sounds-audio-confirmation-002",
+   "category": "ui",
+   "subtype": "notification",
+   "title": "Confirm",
+   "title_cs": "Potvrzení",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/interface-sounds",
+    "file": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+    "entry": "Audio/confirmation_002.ogg"
+   },
+   "pack": "Kenney Interface Sounds"
+  },
+  {
+   "id": "oga-kenney-interface-sounds-audio-error-006",
+   "category": "ui",
+   "subtype": "notification",
+   "title": "Error",
+   "title_cs": "Chyba",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/interface-sounds",
+    "file": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+    "entry": "Audio/error_006.ogg"
+   },
+   "pack": "Kenney Interface Sounds"
+  },
+  {
+   "id": "ext-typing-keyboard",
+   "category": "ui",
+   "subtype": "typing",
+   "title": "Keyboard typing",
+   "title_cs": "Psaní na klávesnici",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+    "file": "https://opengameart.org/sites/default/files/unicae_games_keyboard_soundpack_1_0.zip",
+    "entry": "Human Typing/human_vel-004.wav"
+   },
+   "starter": true
+  },
+  {
+   "id": "ext-typing-model-m",
+   "category": "ui",
+   "subtype": "typing",
+   "title": "Mechanical keyboard",
+   "title_cs": "Mechanická klávesnice",
+   "from": {
+    "type": "commons",
+    "title": "File:Typing - Model M 1986.ogg"
+   },
+   "start": 1,
+   "length": 6
+  },
+  {
+   "id": "ext-typing-laptop",
+   "category": "ui",
+   "subtype": "typing",
+   "title": "Laptop typing",
+   "title_cs": "Psaní na notebooku",
+   "from": {
+    "type": "commons",
+    "title": "File:Typing medium speed.ogg"
+   },
+   "start": 2,
+   "length": 6
+  },
+  {
+   "id": "ext-typing-keypress",
+   "category": "ui",
+   "subtype": "typing",
+   "title": "Single key",
+   "title_cs": "Jedna klávesa",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+    "file": "https://opengameart.org/sites/default/files/unicae_games_keyboard_soundpack_1_0.zip",
+    "entry": "Single Keys/keypress-001.wav"
+   }
+  },
+  {
+   "id": "ext-typewriter",
+   "category": "ui",
+   "subtype": "typing",
+   "title": "Typewriter",
+   "title_cs": "Psací stroj",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/typewriter-sounds",
+    "file": "https://opengameart.org/sites/default/files/typewriter1.wav"
+   }
+  },
+  {
+   "id": "bl-shutter-1",
+   "category": "mechanical",
+   "subtype": "shutter",
+   "title": "Camera shutter",
+   "title_cs": "Závěrka foťáku",
+   "from": {
+    "type": "synth",
+    "name": "shutter-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-shutter-2",
+   "category": "mechanical",
+   "subtype": "shutter",
+   "title": "Shutter and film wind",
+   "title_cs": "Závěrka a natažení filmu",
+   "from": {
+    "type": "synth",
+    "name": "shutter-2"
+   }
+  },
+  {
+   "id": "ext-shutter-camera-1",
+   "category": "mechanical",
+   "subtype": "shutter",
+   "title": "Camera shutter, real",
+   "title_cs": "Závěrka foťáku, skutečná",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/202-more-sound-effects",
+    "file": "https://opengameart.org/sites/default/files/MoreSounds.zip",
+    "entry": "Camera/Camera_01.wav"
+   }
+  },
+  {
+   "id": "ext-shutter-camera-2",
+   "category": "mechanical",
+   "subtype": "shutter",
+   "title": "Camera shutter, DSLR",
+   "title_cs": "Závěrka zrcadlovky",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/202-more-sound-effects",
+    "file": "https://opengameart.org/sites/default/files/MoreSounds.zip",
+    "entry": "Camera/Camera_02.wav"
+   }
+  },
+  {
+   "id": "ext-shutter-facade",
+   "category": "mechanical",
+   "subtype": "shutter",
+   "title": "Camera click",
+   "title_cs": "Cvaknutí foťáku",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/camerashudder",
+    "file": "https://opengameart.org/sites/default/files/camera_0.ogg"
+   }
+  },
+  {
+   "id": "oga-100-cc0-sfx-switch-01",
+   "category": "mechanical",
+   "subtype": "switch",
+   "title": "Light switch",
+   "title_cs": "Vypínač",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/100-cc0-sfx",
+    "file": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+    "entry": "switch_01.ogg"
+   },
+   "starter": true,
+   "pack": "100 CC0 SFX"
+  },
+  {
+   "id": "oga-100-cc0-sfx-switch-02",
+   "category": "mechanical",
+   "subtype": "switch",
+   "title": "Switch, heavy",
+   "title_cs": "Vypínač, těžký",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/100-cc0-sfx",
+    "file": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+    "entry": "switch_02.ogg"
+   },
+   "pack": "100 CC0 SFX"
+  },
+  {
+   "id": "ext-motor-car-start",
+   "category": "mechanical",
+   "subtype": "motor",
+   "title": "Car engine start",
+   "title_cs": "Nastartování auta",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/car-engine-start-01",
+    "file": "https://opengameart.org/sites/default/files/generic_car_startengine.wav"
+   }
+  },
+  {
+   "id": "ext-motor-moped",
+   "category": "mechanical",
+   "subtype": "motor",
+   "title": "Moped passing by",
+   "title_cs": "Moped kolem",
+   "from": {
+    "type": "commons",
+    "title": "File:Moped driving by.ogg"
+   },
+   "length": 10
+  },
+  {
+   "id": "ext-motor-motorbike",
+   "category": "mechanical",
+   "subtype": "motor",
+   "title": "Motorbike",
+   "title_cs": "Motorka",
+   "from": {
+    "type": "commons",
+    "title": "File:Motorbike 1.ogg"
+   }
+  },
+  {
+   "id": "oga-100-cc0-sfx-machine-01",
+   "category": "mechanical",
+   "subtype": "motor",
+   "title": "Machine",
+   "title_cs": "Stroj",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/100-cc0-sfx",
+    "file": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+    "entry": "machine_01.ogg"
+   },
+   "pack": "100 CC0 SFX"
+  },
+  {
+   "id": "oga-100-cc0-sfx-door-01",
+   "category": "mechanical",
+   "subtype": "door",
+   "title": "Door creak",
+   "title_cs": "Dveře, vrzání",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/100-cc0-sfx",
+    "file": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+    "entry": "door_01.ogg"
+   },
+   "starter": true,
+   "pack": "100 CC0 SFX"
+  },
+  {
+   "id": "oga-100-cc0-sfx-door-close-01",
+   "category": "mechanical",
+   "subtype": "door",
+   "title": "Door close",
+   "title_cs": "Zavření dveří",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/100-cc0-sfx",
+    "file": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+    "entry": "door_close_01.ogg"
+   },
+   "pack": "100 CC0 SFX"
+  },
+  {
+   "id": "oga-kenney-rpg-audio-ogg-dooropen-1",
+   "category": "mechanical",
+   "subtype": "door",
+   "title": "Wooden door",
+   "title_cs": "Dřevěné dveře",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/50-rpg-sound-effects",
+    "file": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+    "entry": "OGG/doorOpen_1.ogg"
+   },
+   "pack": "Kenney RPG Audio"
+  },
+  {
+   "id": "ext-zip-jacket",
+   "category": "mechanical",
+   "subtype": "zip",
+   "title": "Zipper",
+   "title_cs": "Zip",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/zipper",
+    "file": "https://opengameart.org/sites/default/files/zipper-1.wav"
+   }
+  },
+  {
+   "id": "bl-clock-1",
+   "category": "mechanical",
+   "subtype": "clock",
+   "title": "Clock ticking",
+   "title_cs": "Tikání hodin",
+   "from": {
+    "type": "synth",
+    "name": "clock-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-clock-2",
+   "category": "mechanical",
+   "subtype": "clock",
+   "title": "Fast ticking",
+   "title_cs": "Rychlé tikání",
+   "from": {
+    "type": "synth",
+    "name": "clock-2"
+   }
+  },
+  {
+   "id": "ext-clock-real",
+   "category": "mechanical",
+   "subtype": "clock",
+   "title": "Clock ticking, real",
+   "title_cs": "Tikání hodin, skutečné",
+   "from": {
+    "type": "commons",
+    "title": "File:Clock ticking.ogg"
+   },
+   "length": 8
+  },
+  {
+   "id": "ext-clock-alarm",
+   "category": "mechanical",
+   "subtype": "clock",
+   "title": "Alarm clock ticking",
+   "title_cs": "Budík, tikání",
+   "from": {
+    "type": "commons",
+    "title": "File:Alarm clock ticking.ogg"
+   },
+   "length": 8
+  },
+  {
+   "id": "bl-braam-1",
+   "category": "film",
+   "subtype": "braam",
+   "title": "Braam",
+   "title_cs": "Braam",
+   "from": {
+    "type": "synth",
+    "name": "braam-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-braam-2",
+   "category": "film",
+   "subtype": "braam",
+   "title": "Braam, deep",
+   "title_cs": "Braam, hluboký",
+   "from": {
+    "type": "synth",
+    "name": "braam-2"
+   }
+  },
+  {
+   "id": "bl-braam-3",
+   "category": "film",
+   "subtype": "braam",
+   "title": "Braam, short",
+   "title_cs": "Braam, krátký",
+   "from": {
+    "type": "synth",
+    "name": "braam-3"
+   }
+  },
+  {
+   "id": "bl-drone-1",
+   "category": "film",
+   "subtype": "drone",
+   "title": "Dark drone",
+   "title_cs": "Temný dron",
+   "from": {
+    "type": "synth",
+    "name": "drone-1"
+   },
+   "starter": true,
+   "ambience": true
+  },
+  {
+   "id": "bl-drone-2",
+   "category": "film",
+   "subtype": "drone",
+   "title": "Calm drone",
+   "title_cs": "Klidný dron",
+   "from": {
+    "type": "synth",
+    "name": "drone-2"
+   },
+   "ambience": true
+  },
+  {
+   "id": "bl-tension-1",
+   "category": "film",
+   "subtype": "tension",
+   "title": "Tension strings",
+   "title_cs": "Napětí, smyčce",
+   "from": {
+    "type": "synth",
+    "name": "tension-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-tension-2",
+   "category": "film",
+   "subtype": "tension",
+   "title": "Heartbeat",
+   "title_cs": "Tlukot srdce",
+   "from": {
+    "type": "synth",
+    "name": "tension-2"
+   }
+  },
+  {
+   "id": "oga-kenney-sci-fi-sounds-audio-explosioncrunch-002",
+   "category": "film",
+   "subtype": "explosion",
+   "title": "Explosion",
+   "title_cs": "Výbuch",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/sci-fi-sounds",
+    "file": "https://opengameart.org/sites/default/files/sci-fi_sounds.zip",
+    "entry": "Audio/explosionCrunch_002.ogg"
+   },
+   "starter": true,
+   "pack": "Kenney Sci-fi Sounds"
+  },
+  {
+   "id": "oga-kenney-sci-fi-sounds-audio-explosioncrunch-004",
+   "category": "film",
+   "subtype": "explosion",
+   "title": "Explosion, big",
+   "title_cs": "Výbuch, velký",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/sci-fi-sounds",
+    "file": "https://opengameart.org/sites/default/files/sci-fi_sounds.zip",
+    "entry": "Audio/explosionCrunch_004.ogg"
+   },
+   "pack": "Kenney Sci-fi Sounds"
+  },
+  {
+   "id": "oga-kenney-sci-fi-sounds-audio-lowfrequency-explosion-000",
+   "category": "film",
+   "subtype": "explosion",
+   "title": "Explosion, distant",
+   "title_cs": "Výbuch, vzdálený",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/sci-fi-sounds",
+    "file": "https://opengameart.org/sites/default/files/sci-fi_sounds.zip",
+    "entry": "Audio/lowFrequency_explosion_000.ogg"
+   },
+   "pack": "Kenney Sci-fi Sounds"
+  },
+  {
+   "id": "oga-100-cc0-sfx-explosion",
+   "category": "film",
+   "subtype": "explosion",
+   "title": "Explosion, short",
+   "title_cs": "Výbuch, krátký",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/100-cc0-sfx",
+    "file": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+    "entry": "explosion.ogg"
+   },
+   "pack": "100 CC0 SFX"
+  },
+  {
+   "id": "bl-countdown-1",
+   "category": "film",
+   "subtype": "ticking",
+   "title": "Countdown beeps",
+   "title_cs": "Odpočet, pípání",
+   "from": {
+    "type": "synth",
+    "name": "countdown-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-countdown-2",
+   "category": "film",
+   "subtype": "ticking",
+   "title": "Ticking clock, tense",
+   "title_cs": "Tikání, napětí",
+   "from": {
+    "type": "synth",
+    "name": "countdown-2"
+   }
+  },
+  {
+   "id": "bl-boing-1",
+   "category": "comic",
+   "subtype": "boing",
+   "title": "Boing",
+   "title_cs": "Boing",
+   "from": {
+    "type": "synth",
+    "name": "boing-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-boing-2",
+   "category": "comic",
+   "subtype": "boing",
+   "title": "Boing, big",
+   "title_cs": "Boing, velký",
+   "from": {
+    "type": "synth",
+    "name": "boing-2"
+   }
+  },
+  {
+   "id": "oga-100-cc0-sfx-spring-01",
+   "category": "comic",
+   "subtype": "boing",
+   "title": "Spring",
+   "title_cs": "Pružina",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/100-cc0-sfx",
+    "file": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+    "entry": "spring_01.ogg"
+   },
+   "pack": "100 CC0 SFX"
+  },
+  {
+   "id": "oga-boings-bung-01",
+   "category": "comic",
+   "subtype": "boing",
+   "title": "Bung",
+   "title_cs": "Bung",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/boings",
+    "file": "https://opengameart.org/sites/default/files/bung_01.mp3"
+   }
+  },
+  {
+   "id": "bl-cartoon-1",
+   "category": "comic",
+   "subtype": "cartoon",
+   "title": "Slide whistle up",
+   "title_cs": "Píšťalka nahoru",
+   "from": {
+    "type": "synth",
+    "name": "cartoon-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-cartoon-2",
+   "category": "comic",
+   "subtype": "cartoon",
+   "title": "Slide whistle down",
+   "title_cs": "Píšťalka dolů",
+   "from": {
+    "type": "synth",
+    "name": "cartoon-2"
+   }
+  },
+  {
+   "id": "bl-cartoon-3",
+   "category": "comic",
+   "subtype": "cartoon",
+   "title": "Bonk",
+   "title_cs": "Bonk",
+   "from": {
+    "type": "synth",
+    "name": "cartoon-3"
+   }
+  },
+  {
+   "id": "bl-cartoon-4",
+   "category": "comic",
+   "subtype": "cartoon",
+   "title": "Honk",
+   "title_cs": "Troubení",
+   "from": {
+    "type": "synth",
+    "name": "cartoon-4"
+   }
+  },
+  {
+   "id": "oga-silly-sound-effects-blah",
+   "category": "comic",
+   "subtype": "cartoon",
+   "title": "Blah",
+   "title_cs": "Blah",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/silly-sound-effects",
+    "file": "https://opengameart.org/sites/default/files/blah.mp3"
+   }
+  },
+  {
+   "id": "bl-fail-1",
+   "category": "comic",
+   "subtype": "fail",
+   "title": "Sad trombone",
+   "title_cs": "Smutný trombon",
+   "from": {
+    "type": "synth",
+    "name": "fail-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "oga-kenney-digital-audio-zapthreetonedown",
+   "category": "comic",
+   "subtype": "fail",
+   "title": "Fail, game",
+   "title_cs": "Fail, hra",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+    "file": "https://opengameart.org/sites/default/files/Digital_SFX_Set.zip",
+    "entry": "zapThreeToneDown.mp3"
+   },
+   "pack": "Kenney Digital Audio"
+  },
+  {
+   "id": "ext-fail-trumpet",
+   "category": "comic",
+   "subtype": "fail",
+   "title": "Game over trumpet",
+   "title_cs": "Trubka, prohra",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/game-over-trumpet-sfx",
+    "file": "https://opengameart.org/sites/default/files/losetrumpet.wav"
+   }
+  },
+  {
+   "id": "ext-fail-cartoon",
+   "category": "comic",
+   "subtype": "fail",
+   "title": "Cartoon fail",
+   "title_cs": "Cartoon fail",
+   "from": {
+    "type": "archive",
+    "item": "QubodupsSfxrBestSfx",
+    "file": "sfx-cartoonFail.wav"
+   }
+  },
+  {
+   "id": "ext-scratch-vinyl",
+   "category": "comic",
+   "subtype": "scratch",
+   "title": "Vinyl scratch",
+   "title_cs": "Vinyl scratch",
+   "from": {
+    "type": "sonicpi",
+    "name": "vinyl_scratch"
+   },
+   "starter": true
+  },
+  {
+   "id": "ext-scratch-backspin",
+   "category": "comic",
+   "subtype": "scratch",
+   "title": "Vinyl backspin",
+   "title_cs": "Vinyl backspin",
+   "from": {
+    "type": "sonicpi",
+    "name": "vinyl_backspin"
+   }
+  },
+  {
+   "id": "ext-scratch-rewind",
+   "category": "comic",
+   "subtype": "scratch",
+   "title": "Record rewind",
+   "title_cs": "Přetočení desky",
+   "from": {
+    "type": "sonicpi",
+    "name": "vinyl_rewind"
+   }
+  },
+  {
+   "id": "ext-scratch-it",
+   "category": "comic",
+   "subtype": "scratch",
+   "title": "Scratch",
+   "title_cs": "Scratch",
+   "from": {
+    "type": "commons",
+    "title": "File:Bauchamp - 101 scratch it.ogg"
+   }
+  },
+  {
+   "id": "bl-rimshot-1",
+   "category": "comic",
+   "subtype": "rimshot",
+   "title": "Ba dum tss",
+   "title_cs": "Ba dum tss",
+   "from": {
+    "type": "synth",
+    "name": "rimshot-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "ext-rimshot-sting",
+   "category": "comic",
+   "subtype": "rimshot",
+   "title": "Ba dum tss, drums",
+   "title_cs": "Ba dum tss, bicí",
+   "from": {
+    "type": "commons",
+    "title": "File:Ba dum bum stings.ogg"
+   },
+   "length": 3.5
+  },
+  {
+   "id": "ext-rimshot-slapstick",
+   "category": "comic",
+   "subtype": "rimshot",
+   "title": "Drum roll and cymbal",
+   "title_cs": "Vířivka a činel",
+   "from": {
+    "type": "commons",
+    "title": "File:Sting.ogg"
+   }
+  },
+  {
+   "id": "bl-glitch-1",
+   "category": "glitch",
+   "subtype": "glitch",
+   "title": "Glitch",
+   "title_cs": "Glitch",
+   "from": {
+    "type": "synth",
+    "name": "glitch-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-glitch-2",
+   "category": "glitch",
+   "subtype": "glitch",
+   "title": "Glitch, short",
+   "title_cs": "Glitch, krátký",
+   "from": {
+    "type": "synth",
+    "name": "glitch-2"
+   }
+  },
+  {
+   "id": "bl-glitch-3",
+   "category": "glitch",
+   "subtype": "glitch",
+   "title": "Glitch, long",
+   "title_cs": "Glitch, dlouhý",
+   "from": {
+    "type": "synth",
+    "name": "glitch-3"
+   }
+  },
+  {
+   "id": "bl-glitch-4",
+   "category": "glitch",
+   "subtype": "glitch",
+   "title": "Glitch hit",
+   "title_cs": "Glitch úder",
+   "from": {
+    "type": "synth",
+    "name": "glitch-4"
+   }
+  },
+  {
+   "id": "bl-static-1",
+   "category": "glitch",
+   "subtype": "noise",
+   "title": "TV static",
+   "title_cs": "Šum televize",
+   "from": {
+    "type": "synth",
+    "name": "static-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-static-2",
+   "category": "glitch",
+   "subtype": "noise",
+   "title": "Radio noise",
+   "title_cs": "Šum rádia",
+   "from": {
+    "type": "synth",
+    "name": "static-2"
+   }
+  },
+  {
+   "id": "oga-kenney-sci-fi-sounds-audio-computernoise-000",
+   "category": "glitch",
+   "subtype": "noise",
+   "title": "Computer noise",
+   "title_cs": "Šum počítače",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/sci-fi-sounds",
+    "file": "https://opengameart.org/sites/default/files/sci-fi_sounds.zip",
+    "entry": "Audio/computerNoise_000.ogg"
+   },
+   "pack": "Kenney Sci-fi Sounds"
+  },
+  {
+   "id": "bl-vhs-1",
+   "category": "glitch",
+   "subtype": "vhs",
+   "title": "Tape stop",
+   "title_cs": "Zastavení pásky",
+   "from": {
+    "type": "synth",
+    "name": "vhs-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-vhs-3",
+   "category": "glitch",
+   "subtype": "vhs",
+   "title": "Tape stop, short",
+   "title_cs": "Zastavení pásky, krátké",
+   "from": {
+    "type": "synth",
+    "name": "vhs-3"
+   }
+  },
+  {
+   "id": "bl-vhs-2",
+   "category": "glitch",
+   "subtype": "vhs",
+   "title": "VHS rewind",
+   "title_cs": "Přetáčení VHS",
+   "from": {
+    "type": "synth",
+    "name": "vhs-2"
+   }
+  },
+  {
+   "id": "bl-8bit-1",
+   "category": "glitch",
+   "subtype": "8bit",
+   "title": "8-bit coin",
+   "title_cs": "8-bit mince",
+   "from": {
+    "type": "synth",
+    "name": "8bit-1"
+   },
+   "starter": true
+  },
+  {
+   "id": "bl-8bit-2",
+   "category": "glitch",
+   "subtype": "8bit",
+   "title": "8-bit jump",
+   "title_cs": "8-bit skok",
+   "from": {
+    "type": "synth",
+    "name": "8bit-2"
+   }
+  },
+  {
+   "id": "bl-8bit-3",
+   "category": "glitch",
+   "subtype": "8bit",
+   "title": "8-bit power up",
+   "title_cs": "8-bit power up",
+   "from": {
+    "type": "synth",
+    "name": "8bit-3"
+   }
+  },
+  {
+   "id": "bl-8bit-4",
+   "category": "glitch",
+   "subtype": "8bit",
+   "title": "8-bit game over",
+   "title_cs": "8-bit konec hry",
+   "from": {
+    "type": "synth",
+    "name": "8bit-4"
+   }
+  },
+  {
+   "id": "bl-8bit-5",
+   "category": "glitch",
+   "subtype": "8bit",
+   "title": "8-bit laser",
+   "title_cs": "8-bit laser",
+   "from": {
+    "type": "synth",
+    "name": "8bit-5"
+   }
+  },
+  {
+   "id": "ext-laugh-1",
+   "category": "people",
+   "subtype": "laugh",
+   "title": "Laughter",
+   "title_cs": "Smích",
+   "from": {
+    "type": "commons",
+    "title": "File:Laughter.ogg"
+   },
+   "starter": true,
+   "length": 7
+  },
+  {
+   "id": "ext-laugh-2",
+   "category": "people",
+   "subtype": "laugh",
+   "title": "Bursting out laughing",
+   "title_cs": "Výbuch smíchu",
+   "from": {
+    "type": "commons",
+    "title": "File:Bursting out laughing.ogg"
+   },
+   "length": 7
+  },
+  {
+   "id": "ext-laugh-giggle",
+   "category": "people",
+   "subtype": "laugh",
+   "title": "Group giggling",
+   "title_cs": "Chichotání",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/group-giggling",
+    "file": "https://opengameart.org/sites/default/files/group_giggling.ogg"
+   }
+  },
+  {
+   "id": "ext-laugh-supergeek",
+   "category": "people",
+   "subtype": "laugh",
+   "title": "Laugh",
+   "title_cs": "Zasmání",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/do-you-remember-laughter",
+    "file": "https://opengameart.org/sites/default/files/ogalaughter_2.ogg"
+   }
+  },
+  {
+   "id": "ext-laugh-cartoon",
+   "category": "people",
+   "subtype": "laugh",
+   "title": "Cartoon laugh",
+   "title_cs": "Cartoon smích",
+   "from": {
+    "type": "commons",
+    "title": "File:Cartoon Laugh.ogg"
+   }
+  },
+  {
+   "id": "ext-applause-1",
+   "category": "people",
+   "subtype": "applause",
+   "title": "Applause",
+   "title_cs": "Potlesk",
+   "from": {
+    "type": "commons",
+    "title": "File:Applause i.ogg"
+   },
+   "starter": true,
+   "length": 10
+  },
+  {
+   "id": "ext-applause-2",
+   "category": "people",
+   "subtype": "applause",
+   "title": "Applause, short",
+   "title_cs": "Potlesk, krátký",
+   "from": {
+    "type": "commons",
+    "title": "File:Applause ii.ogg"
+   }
+  },
+  {
+   "id": "ext-applause-hall",
+   "category": "people",
+   "subtype": "applause",
+   "title": "Applause in a big hall",
+   "title_cs": "Potlesk ve velkém sále",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/applause-in-a-large-hall-or-church",
+    "file": "https://opengameart.org/sites/default/files/applause-clapping-church-crowd-immersive.wav"
+   },
+   "length": 12
+  },
+  {
+   "id": "ext-applause-slow",
+   "category": "people",
+   "subtype": "applause",
+   "title": "Applause, slow start",
+   "title_cs": "Potlesk, pomalý nástup",
+   "from": {
+    "type": "commons",
+    "title": "File:Slow starting applause.ogg"
+   },
+   "length": 15
+  },
+  {
+   "id": "ext-applause-hurray",
+   "category": "people",
+   "subtype": "applause",
+   "title": "Clapping and hurray",
+   "title_cs": "Tleskání a hurá",
+   "from": {
+    "type": "commons",
+    "title": "File:Clapping hurray.ogg"
+   },
+   "length": 10
+  },
+  {
+   "id": "ext-wow-ohh",
+   "category": "people",
+   "subtype": "wow",
+   "title": "Crowd ohh ahh",
+   "title_cs": "Dav, óóó",
+   "from": {
+    "type": "commons",
+    "title": "File:Ohhh ahhh.ogg"
+   },
+   "starter": true
+  },
+  {
+   "id": "ext-wow-hurray",
+   "category": "people",
+   "subtype": "wow",
+   "title": "Hurray",
+   "title_cs": "Hurá",
+   "from": {
+    "type": "commons",
+    "title": "File:Hurray.ogg"
+   }
+  },
+  {
+   "id": "ext-wow-ooo",
+   "category": "people",
+   "subtype": "wow",
+   "title": "Ooooo",
+   "title_cs": "Óóóó",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/oooooooooooooo",
+    "file": "https://opengameart.org/sites/default/files/oooooooooo.ogg"
+   }
+  },
+  {
+   "id": "ext-wow-cheer",
+   "category": "people",
+   "subtype": "wow",
+   "title": "Cheering crowd",
+   "title_cs": "Jásající dav",
+   "from": {
+    "type": "commons",
+    "title": "File:Fireworks end of act applause.ogg"
+   },
+   "start": 20,
+   "length": 10
+  },
+  {
+   "id": "ext-breath-sigh",
+   "category": "people",
+   "subtype": "breath",
+   "title": "Sigh",
+   "title_cs": "Povzdech",
+   "from": {
+    "type": "commons",
+    "title": "File:Three sighs.ogg"
+   },
+   "starter": true,
+   "length": 4
+  },
+  {
+   "id": "ext-breath-hm",
+   "category": "people",
+   "subtype": "breath",
+   "title": "Hm and sigh",
+   "title_cs": "Hm a povzdech",
+   "from": {
+    "type": "commons",
+    "title": "File:Hm and sigh.ogg"
+   }
+  },
+  {
+   "id": "ext-breath-yawn",
+   "category": "people",
+   "subtype": "breath",
+   "title": "Yawn",
+   "title_cs": "Zívnutí",
+   "from": {
+    "type": "commons",
+    "title": "File:Yawning 1.ogg"
+   }
+  },
+  {
+   "id": "ext-breath-tired",
+   "category": "people",
+   "subtype": "breath",
+   "title": "Breathing, tired",
+   "title_cs": "Udýchaný dech",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/breathing-tired",
+    "file": "https://opengameart.org/sites/default/files/breathing%20tired.wav"
+   }
+  },
+  {
+   "id": "ext-breath-gulp",
+   "category": "people",
+   "subtype": "breath",
+   "title": "Gulp",
+   "title_cs": "Polknutí",
+   "from": {
+    "type": "commons",
+    "title": "File:Swallowing gulp.ogg"
+   }
+  },
+  {
+   "id": "ext-amb-city-street",
+   "category": "ambience",
+   "subtype": "city",
+   "title": "City street",
+   "title_cs": "Ulice ve městě",
+   "from": {
+    "type": "commons",
+    "title": "File:Sunday in the city street noise1.ogg"
+   },
+   "starter": true,
+   "start": 10,
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-city-busy",
+   "category": "ambience",
+   "subtype": "city",
+   "title": "Busy street",
+   "title_cs": "Rušná ulice",
+   "from": {
+    "type": "commons",
+    "title": "File:Sagetyrtle - citystreet3 (cc0) (freesound).mp3"
+   },
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-city-traffic",
+   "category": "ambience",
+   "subtype": "city",
+   "title": "Traffic",
+   "title_cs": "Doprava",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/high-traffic-road-sounds",
+    "file": "https://opengameart.org/sites/default/files/gatve%20Varniu_2.ogg"
+   },
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-nature-park",
+   "category": "ambience",
+   "subtype": "nature",
+   "title": "Park with birds",
+   "title_cs": "Park s ptáky",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/park-ambiences",
+    "file": "https://opengameart.org/sites/default/files/park_ambience_birds.wav"
+   },
+   "starter": true,
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-nature-birdsong",
+   "category": "ambience",
+   "subtype": "nature",
+   "title": "Birdsong",
+   "title_cs": "Zpěv ptáků",
+   "from": {
+    "type": "commons",
+    "title": "File:Birdsong mild sunny day.ogg"
+   },
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-nature-breeze",
+   "category": "ambience",
+   "subtype": "nature",
+   "title": "Breeze and birds",
+   "title_cs": "Vánek a ptáci",
+   "from": {
+    "type": "commons",
+    "title": "File:Gentle breeze and birds singing.ogg"
+   },
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-nature-river",
+   "category": "ambience",
+   "subtype": "nature",
+   "title": "River in a park",
+   "title_cs": "Řeka v parku",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/park-ambiences",
+    "file": "https://opengameart.org/sites/default/files/park_ambience_river.wav"
+   },
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-nature-crickets",
+   "category": "ambience",
+   "subtype": "nature",
+   "title": "Crickets at night",
+   "title_cs": "Cvrčci v noci",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/crickets-ambient-noise-loopable",
+    "file": "https://opengameart.org/sites/default/files/crickets_1.mp3"
+   },
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-rain-1",
+   "category": "ambience",
+   "subtype": "rain",
+   "title": "Rain",
+   "title_cs": "Déšť",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/amb-rain-loop-2",
+    "file": "https://opengameart.org/sites/default/files/amb_rain2.flac"
+   },
+   "starter": true,
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-rain-window",
+   "category": "ambience",
+   "subtype": "rain",
+   "title": "Rain on a window",
+   "title_cs": "Déšť na okno",
+   "from": {
+    "type": "commons",
+    "title": "File:Rain against the window.ogg"
+   },
+   "start": 5,
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-rain-thunder",
+   "category": "ambience",
+   "subtype": "rain",
+   "title": "Rain and thunder",
+   "title_cs": "Déšť a hrom",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/rain-long-thunder",
+    "file": "https://opengameart.org/sites/default/files/rain-thunder.ogg"
+   },
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-rain-light",
+   "category": "ambience",
+   "subtype": "rain",
+   "title": "Light rain",
+   "title_cs": "Slabý déšť",
+   "from": {
+    "type": "commons",
+    "title": "File:Rain (1).ogg"
+   },
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-rain-gutter",
+   "category": "ambience",
+   "subtype": "rain",
+   "title": "Rain gutter",
+   "title_cs": "Okap v dešti",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/rain-gutter-loop",
+    "file": "https://opengameart.org/sites/default/files/rain-gutter-loop_0.mp3"
+   },
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-crowd-restaurant",
+   "category": "ambience",
+   "subtype": "crowd",
+   "title": "Restaurant",
+   "title_cs": "Restaurace",
+   "from": {
+    "type": "commons",
+    "title": "File:Restaurant ambience.ogg"
+   },
+   "starter": true,
+   "start": 5,
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-crowd-mall",
+   "category": "ambience",
+   "subtype": "crowd",
+   "title": "Shopping mall",
+   "title_cs": "Obchodní centrum",
+   "from": {
+    "type": "commons",
+    "title": "File:Shopping mall less crowded.ogg"
+   },
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-crowd-cafeteria",
+   "category": "ambience",
+   "subtype": "crowd",
+   "title": "School cafeteria",
+   "title_cs": "Školní jídelna",
+   "from": {
+    "type": "commons",
+    "title": "File:High school cafeteria.ogg"
+   },
+   "start": 5,
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-crowd-market",
+   "category": "ambience",
+   "subtype": "crowd",
+   "title": "Market",
+   "title_cs": "Trh",
+   "from": {
+    "type": "commons",
+    "title": "File:Le marche daligre.ogg"
+   },
+   "start": 10,
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-office-typing",
+   "category": "ambience",
+   "subtype": "office",
+   "title": "Office typing",
+   "title_cs": "Psaní v kanceláři",
+   "from": {
+    "type": "commons",
+    "title": "File:Typing fast.ogg"
+   },
+   "starter": true,
+   "start": 2,
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-office-room",
+   "category": "ambience",
+   "subtype": "office",
+   "title": "Quiet room tone",
+   "title_cs": "Tichá místnost",
+   "from": {
+    "type": "commons",
+    "title": "File:Ambient classroom mono.ogg"
+   },
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "ext-amb-office-printer",
+   "category": "ambience",
+   "subtype": "office",
+   "title": "Printer",
+   "title_cs": "Tiskárna",
+   "from": {
+    "type": "commons",
+    "title": "File:Inkjet printer on and off.ogg"
+   },
+   "ambience": true,
+   "length": 30
+  },
+  {
+   "id": "m-corporate-john-bartmann-birth-of-the-machines",
+   "category": "corporate",
+   "title": "Birth of the Machines",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/machine-learning/birth-of-the-machines/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/zfkn5NZ2I2TnBTugoEViMwaagx4gQknIc6Zizxji.mp3",
+    "author": "John Bartmann"
+   },
+   "starter": true
+  },
+  {
+   "id": "m-corporate-john-bartmann-bright-tomorrow",
+   "category": "corporate",
+   "title": "Bright Tomorrow",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/machine-learning/bright-tomorrow/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/RGBLTRjpK9rWbkFVKfk6MxEDN3knFs3IlecP9JrY.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-corporate-john-bartmann-fancy-a-stroll",
+   "category": "corporate",
+   "title": "Fancy A Stroll",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/making-soundtracks-is-easy/fancy-a-stroll/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/ODQA6mmkn7uElT8wq7Y2ZyBe7DCLHMJFBBnlerfY.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-corporate-john-bartmann-first-bicycle",
+   "category": "corporate",
+   "title": "First Bicycle",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/making-soundtracks-is-easy/first-bicycle/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/CZ1Aj9vhieztmXpoBo1kgmRsuHFckuHZc5ED36rz.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-corporate-john-bartmann-grassroots-programming",
+   "category": "corporate",
+   "title": "Grassroots Programming",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/machine-learning/grassroots-programming/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/ebdGlGrlVGggqCsy8bae9jCdFcgFtlmRLt3Ndaq7.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-corporate-john-bartmann-home-at-last",
+   "category": "corporate",
+   "title": "Home At Last",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/home-at-last/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/John_Bartmann_-_05_-_Home_At_Last.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-corporate-john-bartmann-hopeful-start",
+   "category": "corporate",
+   "title": "Hopeful Start",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/Royalty-Free_Soundtrack_Music_Album_Two/hopeful-start/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/John_Bartmann/Royalty-Free_Soundtrack_Music_Album_Two/John_Bartmann_-_10_-_Hopeful_Start.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-corporate-john-bartmann-into-the-cloud",
+   "category": "corporate",
+   "title": "Into the Cloud",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/machine-learning/into-the-cloud/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/xSW8c5RzgWoollJ7AWcBATOZn91cUjk93yaejNvb.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-pop-holiznacc0-50-over-the-speed-limit",
+   "category": "pop",
+   "title": "50 Over The Speed Limit",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/power-pop/50-over-the-speed-limit/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/nBHRjy9qqBbnbEEJHQAWphNq016wwx2z22RBGkO7.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-pop-holiznacc0-back-in-the-80s",
+   "category": "pop",
+   "title": "Back In The 80s",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/power-pop/back-in-the-80s/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/mwxiOyntd7joJQg0mRq9cJPqRq6NvnrK2Xc3QDUe.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-pop-holiznacc0-bouncing",
+   "category": "pop",
+   "title": "Bouncing",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/power-pop/bouncing/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/jlbq3zqaGWo0V4gnuXk0cF9e5GVUbKGAqNb2C9T5.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-pop-john-bartmann-born-to-boogie",
+   "category": "pop",
+   "title": "Born to Boogie",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/eurodisco-party-heaven/born-to-boogie/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/TlwqGH6OdtTCqi7PLsLBuOv9bKpmqOBzZDjoUAEK.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-pop-john-bartmann-disco-in-the-sky",
+   "category": "pop",
+   "title": "Disco in the Sky",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/eurodisco-party-heaven/disco-in-the-sky/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/AoblFOiqltt03FSmU3RzjvcTcyd3yDtG0nXxtwHo.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-pop-john-bartmann-party-party-disco-party",
+   "category": "pop",
+   "title": "Party Party Disco Party",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/eurodisco-party-heaven/party-party-disco-party/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/KEqvAA6lJXqCs478YhJbvaktfyGsxKmo790q9sFp.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-pop-komiku-pop-city",
+   "category": "pop",
+   "title": "Pop City",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Komiku/Helice_Awesome_Dance_Adventure_/pop-city/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/rHag2n5asnsKq7wtlIIgmthyjjgRytATpuRAxLia.mp3",
+    "author": "Komiku"
+   }
+  },
+  {
+   "id": "m-pop-holiznacc0-day-dreams",
+   "category": "pop",
+   "title": "Day Dreams",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/power-pop/day-dreams/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/rdmpcailrERfJHqDLx64rgA5NtvX0Yjadh0yXGcH.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-pop-holiznacc0-dear-mr-super-computer",
+   "category": "pop",
+   "title": "Dear Mr Super Computer",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/power-pop/dear-mr-super-computer/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/6mRjlU0gvJgHShEyDHlHSmlctyrROaF8dHy7qRC5.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-pop-holiznacc0-earth",
+   "category": "pop",
+   "title": "Earth",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/interstellar-pop-songs/earth/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/VVC4QRiBxUO1UBYrRzHe9SYjyMDmxZf1dJ4JVbDh.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-hiphop-holiznacc0-breath",
+   "category": "hiphop",
+   "title": "Breath",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/bassic/breath-1/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/MTokJHYghctnM7TK15Y79rWFMqRg1NTjusxSjkbZ.mp3",
+    "author": "HoliznaCC0"
+   },
+   "starter": true
+  },
+  {
+   "id": "m-hiphop-holiznacc0-make-love",
+   "category": "hiphop",
+   "title": "Make Love",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/bassic/make-love/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/52htwBAJTL1HZI5L59sDRvSw0r7k67A3UL1eL0iD.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-hiphop-holiznacc0-make-money",
+   "category": "hiphop",
+   "title": "Make Money",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/bassic/make-money/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/4rHAGwpxfZXDye4JNMh9EQs6MsDoQgPyCrxC4pzR.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-hiphop-john-bartmann-boneshake",
+   "category": "hiphop",
+   "title": "Boneshake",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/moody-beats/boneshake/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/TNGDqFAmAva0Q8zLFxiK24NytRGbEpT3KfMGqZTa.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-hiphop-john-bartmann-hood-rat",
+   "category": "hiphop",
+   "title": "Hood Rat",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/moody-beats/hood-rat/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/RIfaGS45nmQWYYphhgTiaYWQ6YuXBH5zQb1R4N9p.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-hiphop-loyalty-freak--dancing-fool",
+   "category": "hiphop",
+   "title": "Dancing Fool",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON/Loyalty_Freak_Music_-_INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON_-_09_Dancing_Fool/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON/Loyalty_Freak_Music_-_09_-_Dancing_Fool.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-hiphop-loyalty-freak--dirty-shoes-blues",
+   "category": "hiphop",
+   "title": "Dirty shoes blues",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON/Loyalty_Freak_Music_-_INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON_-_04_Dirty_shoes_blues/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON/Loyalty_Freak_Music_-_04_-_Dirty_shoes_blues.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-hiphop-loyalty-freak--enby",
+   "category": "hiphop",
+   "title": "Enby",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON/Loyalty_Freak_Music_-_INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON_-_12_Enby/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/INSTRUMENTAL_RB_BEATS_TO_SING_OR_RAP_ON/Loyalty_Freak_Music_-_12_-_Enby.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-hiphop-soundtrack-4-l-urban-warrior-2",
+   "category": "hiphop",
+   "title": "URBAN WARRIOR 2",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/soundtrack-4-life/urban-warrior/urban-warrior-2/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/F2ZejrmCHBJ1WWAt8k3fPr5ouXjCX1XbVkft1ST8.mp3",
+    "author": "Soundtrack 4 Life"
+   }
+  },
+  {
+   "id": "m-hiphop-soundtrack-4-l-urban-warrior-5",
+   "category": "hiphop",
+   "title": "URBAN WARRIOR 5",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/soundtrack-4-life/urban-warrior/urban-warrior-5/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/8NbKkLGqhdb7rZEFbaFgwGlRkBuFPFo79n7hd7VF.mp3",
+    "author": "Soundtrack 4 Life"
+   }
+  },
+  {
+   "id": "m-trap-dizzy-crow-trance-trap-electronic-2",
+   "category": "trap",
+   "title": "Trance trap electronic 237",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/trance-trap-electronic-237",
+    "file": "https://opengameart.org/sites/default/files/Vaporwave_0.ogg",
+    "author": "Dizzy Crow"
+   }
+  },
+  {
+   "id": "m-trap-fupi-mystery-go-brrrr",
+   "category": "trap",
+   "title": "Mystery go brrrr",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/mystery-go-brrrr",
+    "file": "https://opengameart.org/sites/default/files/mysterygobrrrrr_0.ogg",
+    "author": "Fupi"
+   }
+  },
+  {
+   "id": "m-trap-holiznacc0-its-a-trap",
+   "category": "trap",
+   "title": "ITS A TRAP",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/after-dark/its-a-trap-1/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/jhbCVks76D90StBxQkaFNd5xVTbY1FJKUmg4FtXE.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-trap-holiznacc0-only-human",
+   "category": "trap",
+   "title": "ONLY HUMAN",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/only-human/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/M6MKtfnlAnG7z5uPWmlvc2U2rWtcF1HQBp3cQcqZ.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-trap-holiznacc0-pantheon",
+   "category": "trap",
+   "title": "Pantheon",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/pantheon/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/15yiCDxLujj0mWw7LZHHsSxb33E1qfdAHyzoTqPB.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-trap-john-bartmann-back-to-my-roots",
+   "category": "trap",
+   "title": "Back To My Roots",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/happy-trappy-positive-urban-beats/back-to-my-roots/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/Q5RhPfEgqpRFRcCpcLRhG6troO5ALjmMIyzB997c.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-trap-john-bartmann-bright-tenement-skyline",
+   "category": "trap",
+   "title": "Bright Tenement Skyline",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/happy-trappy-positive-urban-beats/bright-tenement-skyline/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/2ykzeT5Lo5TIvFy4ZnozGUqrrQeW1HxQDbbq1fdb.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-trap-john-bartmann-dopest-hope",
+   "category": "trap",
+   "title": "Dopest Hope",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/happy-trappy-positive-urban-beats/dopest-hope/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/v39rpwFh4SZ1MCvfmp9yn6NFr5HqJOiOQpk6trsg.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-trap-umplix-the-child",
+   "category": "trap",
+   "title": "The child",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/the-child",
+    "file": "https://opengameart.org/sites/default/files/the_child_0.wav",
+    "author": "Umplix"
+   }
+  },
+  {
+   "id": "m-trap-umplix-dialogue",
+   "category": "trap",
+   "title": "Dialogue",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/dialogue",
+    "file": "https://opengameart.org/sites/default/files/dialogue.wav",
+    "author": "Umplix"
+   }
+  },
+  {
+   "id": "m-lofi-holiznacc0-birds",
+   "category": "lofi",
+   "title": "Birds",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/birds-lofi-chill/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/BmyGmEp4zz8Ylei2chsvoO4B4P80jWaF8K4bppSF.mp3",
+    "author": "HoliznaCC0"
+   },
+   "starter": true
+  },
+  {
+   "id": "m-lofi-holiznacc0-bubbles",
+   "category": "lofi",
+   "title": "Bubbles",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/bubbles-lofi-bright-relaxed/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/zh5usndkyEfVvKOz8dvsrCd1Ga0jfz4xIcLUendD.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-lofi-holiznacc0-doodles-mp3",
+   "category": "lofi",
+   "title": "Doodles.mp3",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/doodles-lofi-happy-mp3/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/rQGj86J7JXRwu3BRKtB6GIfnwCwI5slkTwfTWqvI.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-lofi-loyalty-freak--beach",
+   "category": "lofi",
+   "title": "Beach",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/MELODIES_WITH_A_BEAT/Loyalty_Freak_Music_-_MELODIES_WITH_A_BEAT_-_08_Beach/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/MELODIES_WITH_A_BEAT/Loyalty_Freak_Music_-_08_-_Beach.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-lofi-loyalty-freak--softly",
+   "category": "lofi",
+   "title": "Softly",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/MELODIES_WITH_A_BEAT/Loyalty_Freak_Music_-_MELODIES_WITH_A_BEAT_-_06_Softly/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/MELODIES_WITH_A_BEAT/Loyalty_Freak_Music_-_06_-_Softly.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-lofi-loyalty-freak--sweet-you",
+   "category": "lofi",
+   "title": "Sweet You",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/MELODIES_WITH_A_BEAT/Loyalty_Freak_Music_-_MELODIES_WITH_A_BEAT_-_01_Sweet_You/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/MELODIES_WITH_A_BEAT/Loyalty_Freak_Music_-_01_-_Sweet_You.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-lofi-omfgdude-chill-lofi-inspired",
+   "category": "lofi",
+   "title": "Chill lofi inspired",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/chill-lofi-inspired",
+    "file": "https://opengameart.org/sites/default/files/ChillLofiR_0.mp3",
+    "author": "omfgdude"
+   }
+  },
+  {
+   "id": "m-lofi-pickentcode-japanese-lofi-hiphop-tra",
+   "category": "lofi",
+   "title": "Japanese lofi hiphop track",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/japanese-lofi-hiphop-track",
+    "file": "https://opengameart.org/sites/default/files/gods_notebook_-_main_theme.mp3",
+    "author": "pickentcode"
+   }
+  },
+  {
+   "id": "m-lofi-holiznacc0-lucid",
+   "category": "lofi",
+   "title": "Lucid",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/lucid-lofi-dreamy-chill/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/je7RethXWuduCoRV6Gq3w25yDXvxYnnOWt5OGlgv.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-dnb-dagameknower-quirky-fast-dnb-8bit-dru",
+   "category": "dnb",
+   "title": "Quirky fast dnb 8bit drums and bass lmfao",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/quirky-fast-dnb-8bit-drums-and-bass-lmfao",
+    "file": "https://opengameart.org/sites/default/files/quirky_dnb_lmfao.mp3",
+    "author": "DaGameKnower"
+   }
+  },
+  {
+   "id": "m-dnb-joth-black-diamond",
+   "category": "dnb",
+   "title": "Black diamond",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/black-diamond",
+    "file": "https://opengameart.org/sites/default/files/Black%20Diamond.mp3",
+    "author": "Joth"
+   }
+  },
+  {
+   "id": "m-dnb-sudocolon-donuordame",
+   "category": "dnb",
+   "title": "Donuordame",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/donuordame",
+    "file": "https://opengameart.org/sites/default/files/Donuordame.mp3",
+    "author": "Sudocolon"
+   }
+  },
+  {
+   "id": "m-dnb-bertsz-drum-and-bass",
+   "category": "dnb",
+   "title": "Drum and bass",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/drum-and-bass",
+    "file": "https://opengameart.org/sites/default/files/ld47.wav",
+    "author": "bertsz"
+   }
+  },
+  {
+   "id": "m-dnb-cynicmusic-hyper-ultra-racing",
+   "category": "dnb",
+   "title": "Hyper ultra racing",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/hyper-ultra-racing",
+    "file": "https://opengameart.org/sites/default/files/AugustUltraAmbience.wav",
+    "author": "cynicmusic"
+   }
+  },
+  {
+   "id": "m-dnb-cynicmusic-hypnotic-chill-extended",
+   "category": "dnb",
+   "title": "Hypnotic chill extended 4 minute mix",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/hypnotic-chill-extended-4-minute-mix",
+    "file": "https://opengameart.org/sites/default/files/2010_June_HypnoticChill_17.mp3",
+    "author": "cynicmusic"
+   }
+  },
+  {
+   "id": "m-dnb-isaiah658-final-hour",
+   "category": "dnb",
+   "title": "Final hour",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/final-hour",
+    "file": "https://opengameart.org/sites/default/files/Final-Hour-isaiah658_0.mp3",
+    "author": "isaiah658"
+   }
+  },
+  {
+   "id": "m-dnb-obscure-music-bright-glitch-dnb-theme",
+   "category": "dnb",
+   "title": "Bright glitch dnb theme piano",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/bright-glitch-dnb-theme-piano",
+    "file": "https://opengameart.org/sites/default/files/i%2B%2B.mp3",
+    "author": "obscure music"
+   }
+  },
+  {
+   "id": "m-dnb-obscure-music-strange-dnb-piano-theme",
+   "category": "dnb",
+   "title": "Strange dnb piano theme",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/strange-dnb-piano-theme",
+    "file": "https://opengameart.org/sites/default/files/At%205%27pm%20%28promodj.com%29.mp3",
+    "author": "obscure music"
+   }
+  },
+  {
+   "id": "m-dnb-obscure-music-lo-fi-chiptune-glitch-dn",
+   "category": "dnb",
+   "title": "Lo fi chiptune glitch dnb",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/lo-fi-chiptune-glitch-dnb",
+    "file": "https://opengameart.org/sites/default/files/OldBrokenRadio.mp3",
+    "author": "obscure music"
+   }
+  },
+  {
+   "id": "m-electronic-holiznacc0-machines-with-feelings",
+   "category": "electronic",
+   "title": "Machines With Feelings",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/waves-of-nostalgia-2/machines-with-feelings/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/mmejh2WUiSgYYUiVyzc8YPSrKmKpYCFg3G3mS9cj.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-electronic-holiznacc0-night-life",
+   "category": "electronic",
+   "title": "Night Life",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/waves-of-nostalgia-2/night-life/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/yYvl1UOJqmrvHNetZJWEu6TOkQPLZwqszdca7fGf.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-electronic-holiznacc0-street-lights-passing-by",
+   "category": "electronic",
+   "title": "Street Lights Passing By",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/waves-of-nostalgia-2/street-lights-passing-by/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/Dic7e8LgNkbdqdsX1jjETsRfbgLdxBLn9rllznl1.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-electronic-loyalty-freak--after-party",
+   "category": "electronic",
+   "title": "After Party",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/ROBOT_DANCE_/Loyalty_Freak_Music_-_ROBOT_DANCE__-_03_After_Party/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/ROBOT_DANCE_/Loyalty_Freak_Music_-_03_-_After_Party.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-electronic-loyalty-freak--everyone-is-so-alive",
+   "category": "electronic",
+   "title": "Everyone is so alive",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/ROBOT_DANCE_/Loyalty_Freak_Music_-_ROBOT_DANCE__-_01_Everyone_is_so_alive/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/ROBOT_DANCE_/Loyalty_Freak_Music_-_01_-_Everyone_is_so_alive.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-electronic-loyalty-freak--high-technologic-beat-ex",
+   "category": "electronic",
+   "title": "High Technologic Beat Explosion",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/ROBOT_DANCE_/Loyalty_Freak_Music_-_ROBOT_DANCE__-_02_High_Technologic_Beat_Explosion/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/ROBOT_DANCE_/Loyalty_Freak_Music_-_02_-_High_Technologic_Beat_Explosion.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-electronic-zane-little-electronic-outlaw",
+   "category": "electronic",
+   "title": "Electronic Outlaw",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/zane-little/digital-cocktail/electronic-outlaw/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/W90EoiWy56PBRAleeSynYUjbIFa8fmI8qPngRjug.mp3",
+    "author": "Zane Little"
+   }
+  },
+  {
+   "id": "m-electronic-zane-little-rhythm-factory",
+   "category": "electronic",
+   "title": "Rhythm Factory",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/zane-little/digital-cocktail/rhythm-factory/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/bU3kvoxVYLHG7TqFTz0cg71DbnYJDQj977WmPEjA.mp3",
+    "author": "Zane Little"
+   }
+  },
+  {
+   "id": "m-electronic-zane-little-synesthesia",
+   "category": "electronic",
+   "title": "Synesthesia",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/zane-little/digital-cocktail/synesthesia/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/atz1Z3hYq7P03oX5kiOvFH7hro0x4XMuFywSD9Qg.mp3",
+    "author": "Zane Little"
+   }
+  },
+  {
+   "id": "m-electronic-loyalty-freak--it-feels-good-to-be-aliv",
+   "category": "electronic",
+   "title": "It feels good to be alive too",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/ROBOT_DANCE_/Loyalty_Freak_Music_-_ROBOT_DANCE__-_04_It_feels_good_to_be_alive_too/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/ROBOT_DANCE_/Loyalty_Freak_Music_-_04_-_It_feels_good_to_be_alive_too.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-rock-holiznacc0-americana",
+   "category": "rock",
+   "title": "Americana",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/rock-montage/americana-1/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/lcamgyu0FARn9mGV1iQogNHwpWqCupY2M9O1D4q1.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-rock-holiznacc0-classic",
+   "category": "rock",
+   "title": "Classic",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/rock-montage/classic/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/7KkRfJDj7UGWOt25IdkSNisMJSHXC7P9LwIUxIVL.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-rock-holiznacc0-jams",
+   "category": "rock",
+   "title": "Jams",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/rock-montage/jams/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/PEvs96WOmGA37goSqtF85IdgOZtIdgZ0nurqn4D1.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-rock-john-bartmann-busy-robots",
+   "category": "rock",
+   "title": "Busy Robots",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/robot-space-rock/busy-robots/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/tuANNMsOaQ1gPJ0oVd3pOHmdvI74WLlX01F6QCb6.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-rock-john-bartmann-four-grown-men-in-a-gara",
+   "category": "rock",
+   "title": "Four Grown Men In A Garage",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/sounds-like-a-dad-band/four-grown-men-in-a-garage/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/r5DZ9LRkw83kf7U4YMLRKtBri5FCzFhjObRHmxPA.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-rock-john-bartmann-haywire",
+   "category": "rock",
+   "title": "Haywire",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/robot-space-rock/haywire/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/tUbx3pWZfisJcMu5wmtv8UFWRSk5mICcPhJscQcy.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-rock-komiku-bad-guys-hq",
+   "category": "rock",
+   "title": "Bad Guys HQ",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Komiku/THE_GIRL_WITH_THE_BASEBALL_BAT/Komiku_-_THE_GIRL_WITH_THE_BASEBALL_BAT_-_02_Bad_Guys_HQ/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Komiku/THE_GIRL_WITH_THE_BASEBALL_BAT/Komiku_-_02_-_Bad_Guys_HQ.mp3",
+    "author": "Komiku"
+   }
+  },
+  {
+   "id": "m-rock-komiku-car-chasing-pew-pew",
+   "category": "rock",
+   "title": "Car chasing pew pew",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Komiku/THE_GIRL_WITH_THE_BASEBALL_BAT/Komiku_-_THE_GIRL_WITH_THE_BASEBALL_BAT_-_04_Car_chasing_pew_pew/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Komiku/THE_GIRL_WITH_THE_BASEBALL_BAT/Komiku_-_04_-_Car_chasing_pew_pew.mp3",
+    "author": "Komiku"
+   }
+  },
+  {
+   "id": "m-rock-komiku-final-fight",
+   "category": "rock",
+   "title": "Final Fight",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Komiku/THE_GIRL_WITH_THE_BASEBALL_BAT/Komiku_-_THE_GIRL_WITH_THE_BASEBALL_BAT_-_08_Final_Fight/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Komiku/THE_GIRL_WITH_THE_BASEBALL_BAT/Komiku_-_08_-_Final_Fight.mp3",
+    "author": "Komiku"
+   }
+  },
+  {
+   "id": "m-rock-loyalty-freak--ghost-surf-rock",
+   "category": "rock",
+   "title": "Ghost Surf Rock",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/WITCHY_BATTY_SPOOKY_HALLOWEEN_IN_SEPTEMBER_/Ghost_Surf_Rock/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/WITCHY_BATTY_SPOOKY_HALLOWEEN_IN_SEPTEMBER_/Loyalty_Freak_Music_-_13_-_Ghost_Surf_Rock.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-punk-holiznacc0-grunge",
+   "category": "punk",
+   "title": "Grunge",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/rock-montage/grunge/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/PudO8yqUuwHYDnHJSVIMzh5Bshy5K5wDnhwH58Y4.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-punk-holiznacc0-punk",
+   "category": "punk",
+   "title": "Punk",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/rock-montage/punk/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/Abb9uO4mRmose8NbER3XSh0DDvXwSh7xdyh3gkSP.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-punk-komiku-a-pint-of-rhum",
+   "category": "punk",
+   "title": "A pint of rhum",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Komiku/ULTRA_PERSON_VOL3/Komiku_-_ULTRA_PERSON_VOL3_-_03_A_pint_of_rhum/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Komiku/ULTRA_PERSON_VOL3/Komiku_-_03_-_A_pint_of_rhum.mp3",
+    "author": "Komiku"
+   }
+  },
+  {
+   "id": "m-punk-komiku-boss-4-cobblestone-in-th",
+   "category": "punk",
+   "title": "Boss 4 : Cobblestone in their face",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Komiku/ULTRA_PERSON_VOL3/Komiku_-_ULTRA_PERSON_VOL3_-_02_Boss_4_-_Cobblestone_in_their_face/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Komiku/ULTRA_PERSON_VOL3/Komiku_-_02_-_Boss_4__Cobblestone_in_their_face.mp3",
+    "author": "Komiku"
+   }
+  },
+  {
+   "id": "m-punk-komiku-boss-5-i-m-not-afraid-of",
+   "category": "punk",
+   "title": "Boss 5 : I'm not afraid of you, I can beat you all with cobblestone",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Komiku/ULTRA_PERSON_VOL3/Komiku_-_ULTRA_PERSON_VOL3_-_07_Boss_5_-_Im_not_afraid_of_you_I_can_beat_you_all_with_cobblestone/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Komiku/ULTRA_PERSON_VOL3/Komiku_-_07_-_Boss_5__Im_not_afraid_of_you_I_can_beat_you_all_with_cobblestone.mp3",
+    "author": "Komiku"
+   }
+  },
+  {
+   "id": "m-punk-owlishmedia-race-of-the-wasp",
+   "category": "punk",
+   "title": "Race of the wasp",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/race-of-the-wasp",
+    "file": "https://opengameart.org/sites/default/files/Race%20of%20the%20Wasp.wav",
+    "author": "OwlishMedia"
+   }
+  },
+  {
+   "id": "m-punk-pro-sensory-punk-hardcore",
+   "category": "punk",
+   "title": "Punk hardcore",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/punk-hardcore",
+    "file": "https://opengameart.org/sites/default/files/Flesh%20and%20Blood_0.mp3",
+    "author": "Pro Sensory"
+   }
+  },
+  {
+   "id": "m-punk-pro-sensory-a-resting-soul",
+   "category": "punk",
+   "title": "A resting soul",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/a-resting-soul",
+    "file": "https://opengameart.org/sites/default/files/Rest_9.mp3",
+    "author": "Pro Sensory"
+   }
+  },
+  {
+   "id": "m-punk-shuhei-yasuda-crate-punks-ost",
+   "category": "punk",
+   "title": "Crate punks ost",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/crate-punks-ost",
+    "file": "https://opengameart.org/sites/default/files/cratePunksOST_5.mp3",
+    "author": "Shuhei Yasuda"
+   }
+  },
+  {
+   "id": "m-punk-annandistance-fast-cheerful-punk-rock",
+   "category": "punk",
+   "title": "Fast cheerful punk rock lo fi",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/fast-cheerful-punk-rock-lo-fi",
+    "file": "https://opengameart.org/sites/default/files/fastsong_0.ogg",
+    "author": "annandistance"
+   }
+  },
+  {
+   "id": "m-metal-emma-ma-megasong",
+   "category": "metal",
+   "title": "Megasong",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/megasong",
+    "file": "https://opengameart.org/sites/default/files/megasong_0.mp3",
+    "author": "Emma_MA"
+   }
+  },
+  {
+   "id": "m-metal-koi-discovery-the-horrible-thing",
+   "category": "metal",
+   "title": "The Horrible Thing",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/koi-discovery/hypercube/the-horrible-thing/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/wgWSoyNM1bD4HIrBds0pn0ZVzEVj2nUpNGXCWwdP.mp3",
+    "author": "Koi-discovery"
+   }
+  },
+  {
+   "id": "m-metal-loyalty-freak--extra-metal",
+   "category": "metal",
+   "title": "EXTRA METAL",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/HYPER_METAL_/Loyalty_Freak_Music_-_HYPER_METAL__-_05_EXTRA_METAL/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/HYPER_METAL_/Loyalty_Freak_Music_-_05_-_EXTRA_METAL.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-metal-loyalty-freak--giga-metal",
+   "category": "metal",
+   "title": "GIGA METAL",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/HYPER_METAL_/Loyalty_Freak_Music_-_HYPER_METAL__-_07_GIGA_METAL/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/HYPER_METAL_/Loyalty_Freak_Music_-_07_-_GIGA_METAL.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-metal-loyalty-freak--maxi-metal",
+   "category": "metal",
+   "title": "MAXI METAL",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/HYPER_METAL_/Loyalty_Freak_Music_-_HYPER_METAL__-_02_MAXI_METAL/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/HYPER_METAL_/Loyalty_Freak_Music_-_02_-_MAXI_METAL.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-metal-mintodog-heavy-battle-1",
+   "category": "metal",
+   "title": "Heavy battle 1",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/heavy-battle-1",
+    "file": "https://opengameart.org/sites/default/files/heavy_battle_1_bpm190.mp3",
+    "author": "MintoDog"
+   }
+  },
+  {
+   "id": "m-metal-patrick-davies-slasher-scythe",
+   "category": "metal",
+   "title": "Slasher Scythe",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/patrick-davies/single/slasher-scythe/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/QqRVdcB8ZhurzUDsPWyd26PHHSPj1JYOhHr68UWf.mp3",
+    "author": "Patrick Davies"
+   }
+  },
+  {
+   "id": "m-metal-soundtrack-4-l-brutal-time",
+   "category": "metal",
+   "title": "BRUTAL TIME",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/soundtrack-4-life/single/brutal-time/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/sVaP3NG8Q1K3qJf5g7LtjpP3Hyr4Y9pEbk0b5M7m.mp3",
+    "author": "Soundtrack 4 Life"
+   }
+  },
+  {
+   "id": "m-metal-the-real-monot-metal-song-energetic",
+   "category": "metal",
+   "title": "Metal song energetic",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/metal-song-energetic",
+    "file": "https://opengameart.org/sites/default/files/ente_evil_0.mp3",
+    "author": "The Real Monoton Artist"
+   }
+  },
+  {
+   "id": "m-metal-the-wanderer-coldness",
+   "category": "metal",
+   "title": "Coldness",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/stranger/seven-elements/coldness/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/AaqghOUzDGVfjrUgMVre0dkgAI3Es3PPrVZ8d6Qo.mp3",
+    "author": "The Wanderer"
+   }
+  },
+  {
+   "id": "m-jazz-art-flower-daisy-flower",
+   "category": "jazz",
+   "title": "Daisy Flower",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/art-flower/all-that-jazz/art-flower-daisy-flower/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/sdTmcczXV21t3pWy5f7kTPPpnySprTM2E51KPD0e.mp3",
+    "author": "Art Flower"
+   }
+  },
+  {
+   "id": "m-jazz-art-flower-dancing-bee",
+   "category": "jazz",
+   "title": "Dancing Bee",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/art-flower/all-that-jazz/art-flower-dancing-bee/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/4XAHPdyEvPrQtzeB2I5TrNBu062rKFEQHOgsYpGO.mp3",
+    "author": "Art Flower"
+   }
+  },
+  {
+   "id": "m-jazz-emma-ma-jazz-n-brass-loop",
+   "category": "jazz",
+   "title": "Jazz n brass loop",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/jazz-n-brass-loop",
+    "file": "https://opengameart.org/sites/default/files/jazznbrass%20loop.wav",
+    "author": "Emma_MA"
+   }
+  },
+  {
+   "id": "m-jazz-holiznacc0-1-jazz",
+   "category": "jazz",
+   "title": "1 (jazz)",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/busted-guitar-jazz/1-jazz/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/ClQc5eeEHJlnBM0GxgtOwzehhkht5mu57hJr7sq2.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-jazz-holiznacc0-2-jazz",
+   "category": "jazz",
+   "title": "2 (jazz)",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/busted-guitar-jazz/2-jazz/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/RAhpT3UVJ6LGPxXrM8atr526kdskbJTAs1Fw1QRw.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-jazz-holiznacc0-3-jazz",
+   "category": "jazz",
+   "title": "3 (jazz)",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/busted-guitar-jazz/3-jazz/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/gWykWiyFIQwOsAHlAKIDpFoP0bFz3sH38oqfytFF.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-jazz-john-bartmann-afro-sax-freakout",
+   "category": "jazz",
+   "title": "Afro Sax Freakout",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/audio-drama-soundtracks-album-four/afro-sax-freakout-1/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/jzXrDnFi3dmyZGk471tq62xcue10RnkvqApG7bP9.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-jazz-john-bartmann-jazzy-detective",
+   "category": "jazz",
+   "title": "Jazzy Detective",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/Royalty-Free_Soundtrack_Music_Album_Two/jazzy-detective/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/John_Bartmann/Royalty-Free_Soundtrack_Music_Album_Two/John_Bartmann_-_07_-_Jazzy_Detective.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-jazz-john-bartmann-robot-gypsy-jazz",
+   "category": "jazz",
+   "title": "Robot Gypsy Jazz",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/robot-gypsy-jazz/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/John_Bartmann_-_13_-_Robot_Gypsy_Jazz.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-jazz-joth-bossa-nova",
+   "category": "jazz",
+   "title": "Bossa nova",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/bossa-nova",
+    "file": "https://opengameart.org/sites/default/files/8bit%20Bossa.mp3",
+    "author": "Joth"
+   }
+  },
+  {
+   "id": "m-swing-doge-catchy-swing",
+   "category": "swing",
+   "title": "Catchy swing",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/catchy-swing",
+    "file": "https://opengameart.org/sites/default/files/catchyswing_0.mp3",
+    "author": "Doge"
+   }
+  },
+  {
+   "id": "m-swing-g-p-electro-swing-type",
+   "category": "swing",
+   "title": "Electro swing type",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/electro-swing-type",
+    "file": "https://opengameart.org/sites/default/files/electroswingster_1.mp3",
+    "author": "G_P"
+   }
+  },
+  {
+   "id": "m-swing-g-p-electont-swing",
+   "category": "swing",
+   "title": "Electont swing",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/electont-swing",
+    "file": "https://opengameart.org/sites/default/files/electont_swing.mp3",
+    "author": "G_P"
+   }
+  },
+  {
+   "id": "m-swing-haley-halcyon-nes-chiptune-swingshot-s",
+   "category": "swing",
+   "title": "Nes chiptune swingshot swing jazz",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/nes-chiptune-swingshot-swing-jazz",
+    "file": "https://opengameart.org/sites/default/files/swing.ogg",
+    "author": "Haley Halcyon"
+   }
+  },
+  {
+   "id": "m-swing-holiznacc0-swingin-richards",
+   "category": "swing",
+   "title": "Swingin' Richards",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/holiznacc0/orphaned-media/swingin-richards/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/3zGwm97BU4IbBgOcge22xSN8BJOkks5j9LmqZ7nT.mp3",
+    "author": "HoliznaCC0"
+   }
+  },
+  {
+   "id": "m-swing-john-bartmann-allez-allez",
+   "category": "swing",
+   "title": "Allez! Allez!",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/picnic-on-the-seine-euro-vacation-sounds/allez-allez/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/8vUJTCPtVTmaClMrgs6PSODbIDwws9jDkf3Unrbt.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-swing-john-bartmann-another-grappa-monsieur",
+   "category": "swing",
+   "title": "Another Grappa, Monsieur?",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/picnic-on-the-seine-euro-vacation-sounds/another-grappa-monsieur/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/apjVm4QlrQgwZNEeVzCdc5RnhVcGJybNREntucg0.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-swing-john-bartmann-balkan-gypsy-party",
+   "category": "swing",
+   "title": "Balkan Gypsy Party",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/balkan-gypsy-party/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/John_Bartmann_-_06_-_Balkan_Gypsy_Party.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-swing-spring-spring-cugzilia-ii-20-taxi-them",
+   "category": "swing",
+   "title": "Cugzilia ii 20 taxi theme",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/cugzilia-ii-20-taxi-theme",
+    "file": "https://opengameart.org/sites/default/files/spring_spring_-_cugzilia_ii-_original_soundtrack_-_05_taxi_theme_0.flac",
+    "author": "Spring Spring"
+   }
+  },
+  {
+   "id": "m-swing-spring-spring-jazz-1",
+   "category": "swing",
+   "title": "Jazz 1",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/jazz-1",
+    "file": "https://opengameart.org/sites/default/files/jazz_2.ogg",
+    "author": "Spring Spring"
+   }
+  },
+  {
+   "id": "m-acoustic-john-bartmann-annabelle-s-theme",
+   "category": "acoustic",
+   "title": "Annabelle's Theme",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/softly-boldly-with-a-piano/annabelles-theme/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/jnNVTWDQ4C3EpTg4WB8qrVb5zm7Hm05SRDWBUD0p.mp3",
+    "author": "John Bartmann"
+   },
+   "starter": true
+  },
+  {
+   "id": "m-acoustic-john-bartmann-autumn-wind",
+   "category": "acoustic",
+   "title": "Autumn Wind",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/softly-boldly-with-a-piano/autumn-wind/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/1MAzRKqGai5iOjFyvZaYS3bJu0Q1BzyL5HAmfdlE.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-acoustic-john-bartmann-cowboy-dreams",
+   "category": "acoustic",
+   "title": "Cowboy Dreams",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/western-skies/cowboy-dreams/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/NhsLDCAWfNguzJXyFUOZWvatPmX1klP59Yw7V7tm.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-acoustic-loyalty-freak--go-to-the-picnic",
+   "category": "acoustic",
+   "title": "Go to the Picnic",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/POSITIVE_ATTITUDE_/Loyalty_Freak_Music_-_POSITIVE_ATTITUDE__-_01_Go_to_the_Picnic/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Loyalty_Freak_Music/POSITIVE_ATTITUDE_/Loyalty_Freak_Music_-_01_-_Go_to_the_Picnic.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-acoustic-loyalty-freak--hug-convoy",
+   "category": "acoustic",
+   "title": "Hug Convoy",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/POSITIVE_ATTITUDE_/Loyalty_Freak_Music_-_POSITIVE_ATTITUDE__-_02_Hug_Convoy/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Loyalty_Freak_Music/POSITIVE_ATTITUDE_/Loyalty_Freak_Music_-_02_-_Hug_Convoy.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-acoustic-loyalty-freak--ice-cream-with-you",
+   "category": "acoustic",
+   "title": "Ice Cream with you",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/POSITIVE_ATTITUDE_/Loyalty_Freak_Music_-_POSITIVE_ATTITUDE__-_05_Ice_Cream_with_you/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Loyalty_Freak_Music/POSITIVE_ATTITUDE_/Loyalty_Freak_Music_-_05_-_Ice_Cream_with_you.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-acoustic-john-bartmann-feather-in-a-storm",
+   "category": "acoustic",
+   "title": "Feather In A Storm",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/softly-boldly-with-a-piano/feather-in-a-storm/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/OIWClltmoQLGCRYeYs9NUjT6N2quSEr4V2vF0vgy.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-acoustic-loyalty-freak--sweet-sun",
+   "category": "acoustic",
+   "title": "Sweet Sun",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/POSITIVE_ATTITUDE_/Loyalty_Freak_Music_-_POSITIVE_ATTITUDE__-_04_Sweet_Sun/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Loyalty_Freak_Music/POSITIVE_ATTITUDE_/Loyalty_Freak_Music_-_04_-_Sweet_Sun.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-acoustic-john-bartmann-lonesome-journey",
+   "category": "acoustic",
+   "title": "Lonesome Journey",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/western-skies/lonesome-journey/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/Uqe8YFflnbHMXgq4DEECB3DAfMRALI48SCuqjTe9.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-acoustic-john-bartmann-on-a-breeze",
+   "category": "acoustic",
+   "title": "On A Breeze",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/softly-boldly-with-a-piano/on-a-breeze/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/L0FxEgSkHhybIO4N4x8yD87J3OyyAqw6dJZp1dXz.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-cinematic-codemanu-a-legend-will-rise-orche",
+   "category": "cinematic",
+   "title": "A legend will rise orchestral",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/a-legend-will-rise-orchestral",
+    "file": "https://opengameart.org/sites/default/files/A%20Legend%20Will%20Rise.mp3",
+    "author": "CodeManu"
+   },
+   "starter": true
+  },
+  {
+   "id": "m-cinematic-eldritch-grim-storm-chasers",
+   "category": "cinematic",
+   "title": "Storm chasers",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/storm-chasers",
+    "file": "https://opengameart.org/sites/default/files/the_storm_chasers.wav",
+    "author": "Eldritch Grim"
+   }
+  },
+  {
+   "id": "m-cinematic-eldritch-grim-the-leviathan",
+   "category": "cinematic",
+   "title": "The leviathan",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/the-leviathan",
+    "file": "https://opengameart.org/sites/default/files/leviathan_2.mp3",
+    "author": "Eldritch Grim"
+   }
+  },
+  {
+   "id": "m-cinematic-eldritch-grim-the-sad-battle",
+   "category": "cinematic",
+   "title": "The sad battle",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/the-sad-battle",
+    "file": "https://opengameart.org/sites/default/files/the_sad_battle_0.mp3",
+    "author": "Eldritch Grim"
+   }
+  },
+  {
+   "id": "m-cinematic-john-bartmann-epic-vista-moving-orches",
+   "category": "cinematic",
+   "title": "Epic Vista | Moving Orchestral Electronic Commercial Soundtrack Music",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/making-soundtracks-is-easy/epic-vista-moving-orchestral-electronic-commercial-soundtrack-music/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/S7EzhO3lpwufLCPHNsxPukPtfXK6UenUQckrngC6.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-cinematic-john-bartmann-triumph-of-heroes",
+   "category": "cinematic",
+   "title": "Triumph Of Heroes",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/audio-drama-soundtracks-album-four/triumph-of-heroes-1/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/bSZa9ks1JdD5E5cv9hQuCwfScGVyWkjKe4MpZd6m.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-cinematic-joth-fantasy-orchestral-theme",
+   "category": "cinematic",
+   "title": "Fantasy orchestral theme",
+   "from": {
+    "type": "oga",
+    "page": "https://opengameart.org/content/fantasy-orchestral-theme",
+    "file": "https://opengameart.org/sites/default/files/FantasyOrchestralTheme_1.mp3",
+    "author": "Joth"
+   }
+  },
+  {
+   "id": "m-cinematic-komiku-action-decisive-move",
+   "category": "cinematic",
+   "title": "Action Decisive Move",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Komiku/The_Binge_Watchers__Score_1/Komiku_-_The_Binge_Watchers_-_Score_1_-_19_Action_Decisive_Move/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Komiku/The_Binge_Watchers__Score_1/Komiku_-_19_-_Action_Decisive_Move.mp3",
+    "author": "Komiku"
+   }
+  },
+  {
+   "id": "m-cinematic-komiku-action-introduction",
+   "category": "cinematic",
+   "title": "Action Introduction",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Komiku/The_Binge_Watchers__Score_1/Komiku_-_The_Binge_Watchers_-_Score_1_-_01_Action_Introduction/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Komiku/The_Binge_Watchers__Score_1/Komiku_-_01_-_Action_Introduction.mp3",
+    "author": "Komiku"
+   }
+  },
+  {
+   "id": "m-cinematic-komiku-ambiant-hope",
+   "category": "cinematic",
+   "title": "Ambiant Hope",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Komiku/The_Binge_Watchers__Score_1/Komiku_-_The_Binge_Watchers_-_Score_1_-_10_Ambiant_Hope/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Komiku/The_Binge_Watchers__Score_1/Komiku_-_10_-_Ambiant_Hope.mp3",
+    "author": "Komiku"
+   }
+  },
+  {
+   "id": "m-ambient-john-bartmann-coral-flyby",
+   "category": "ambient",
+   "title": "Coral Flyby",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/underwater-wonders/coral-flyby/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/kVUPu1mNr2c6qagd1080jbgnoAHHOYosnyqOLL5r.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-ambient-john-bartmann-endless-seascape",
+   "category": "ambient",
+   "title": "Endless Seascape",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/underwater-wonders/endless-seascape/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/KnBfOg0q4qdrlovrdZ6joJRF8nM5SvqvuC2dMin8.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-ambient-john-bartmann-open-oceans",
+   "category": "ambient",
+   "title": "Open Oceans",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/John_Bartmann/underwater-wonders/open-oceans/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/5qPmyV9Yvk2haOSNlrcw38IHx4txDci3tUAJxJZD.mp3",
+    "author": "John Bartmann"
+   }
+  },
+  {
+   "id": "m-ambient-loyalty-freak--the-swamp",
+   "category": "ambient",
+   "title": "The Swamp",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/Loyalty_Freak_Music/WITCHY_BATTY_SPOOKY_HALLOWEEN_IN_SEPTEMBER_/The_Swamp_1569/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/WITCHY_BATTY_SPOOKY_HALLOWEEN_IN_SEPTEMBER_/Loyalty_Freak_Music_-_08_-_The_Swamp.mp3",
+    "author": "Loyalty Freak Music"
+   }
+  },
+  {
+   "id": "m-ambient-pablo-perez-auras-1",
+   "category": "ambient",
+   "title": "Auras 1",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/pablo-perez/single/auras-1/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/9RcWa8wtd39JCuNoPG8ZCLMmFLq6XJ1YEqydqDWI.mp3",
+    "author": "Pablo Perez"
+   }
+  },
+  {
+   "id": "m-ambient-pablo-perez-auras-10",
+   "category": "ambient",
+   "title": "Auras 10",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/pablo-perez/single/auras-10/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/qNSBxM7x94vZkwq4azzn37NRvbkMPofl19pIm4lW.mp3",
+    "author": "Pablo Perez"
+   }
+  },
+  {
+   "id": "m-ambient-pablo-perez-beyond",
+   "category": "ambient",
+   "title": "Beyond",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/pablo-perez/single/beyond-2/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/pMdaEbiuYxmuLMl1NvgSETziaPFcw1SZFPngAAPE.mp3",
+    "author": "Pablo Perez"
+   }
+  },
+  {
+   "id": "m-ambient-trg-banks-above-the-earth",
+   "category": "ambient",
+   "title": "Above the Earth",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/TRG_Banks/This_train_doesnt_stop_at_Rugby/Above_the_Earth/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/TRG_Banks/This_train_doesnt_stop_at_Rugby/TRG_Banks_-_03_-_Above_the_Earth.mp3",
+    "author": "TRG Banks"
+   }
+  },
+  {
+   "id": "m-ambient-trg-banks-into-dreamland",
+   "category": "ambient",
+   "title": "Into Dreamland",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/TRG_Banks/Return_to_Dreamland/Into_Dreamland/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/TRG_Banks/Return_to_Dreamland/TRG_Banks_-_01_-_Into_Dreamland.mp3",
+    "author": "TRG Banks"
+   }
+  },
+  {
+   "id": "m-ambient-trg-banks-kevin-come-back",
+   "category": "ambient",
+   "title": "Kevin come back",
+   "from": {
+    "type": "fma",
+    "page": "https://freemusicarchive.org/music/TRG_Banks/Dreamland/Kevin_come_back/",
+    "file": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/TRG_Banks/Dreamland/TRG_Banks_-_11_-_Kevin_come_back.mp3",
+    "author": "TRG Banks"
+   }
+  }
+ ]
+}

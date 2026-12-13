@@ -10,6 +10,24 @@ Published at **https://krechkry.github.io/bombo-library/**:
 - `report.md`: what the last build kept and what it left out, and why
 - `starter.json`: the small set BOMBOCUT carries inside the app, so the library works with no internet
 
+## Curated library (version 2)
+
+`https://krechkry.github.io/bombo-library/v2/` is the curated library BOMBOCUT 1.5 reads: a small hand-picked set
+for video editing instead of hundreds of game sounds (why: `audit-2026-12.md`).
+
+- `curated.json`: categories (names in English and Czech, subtypes) and every item in the curator's order. The app
+  shows them in this order, not by the alphabet. Built by `tools/curated.py` into `site/v2` (`manifest.json`
+  version 2, `starter.json`, `report.md`, `index.html` = a page to listen to everything).
+- Sources: OpenGameArt (CC0 checked on the page), archive.org (the item's `licenseurl` must be CC0 or the public
+  domain mark), Wikimedia Commons (CC0 or released into the public domain by the author), and sounds made by
+  `tools/synth.py` from plain math (no recording, CC0, author "Bombo Library").
+- Effects are trimmed and brought to the same loudness (peak at most -1 dBFS), music and ambiences normalized to
+  -16 / -20 LUFS (two passes), AAC, mono when the source is mono.
+- Manifest version 2 adds `categories` (`id`, `kind`, `name` {en, cs}, `subtypes`) and per item `subtype`, `order`,
+  `titles` {cs} and `tags`. Licenses stay `CC0-1.0` or `Public domain`: no credits needed anywhere.
+
+The first library (below) stays at the site's root for older app builds.
+
 ## Where the files come from
 
 Nothing is uploaded by hand. A GitHub Action (`.github/workflows/build.yml`, runs on every change of
